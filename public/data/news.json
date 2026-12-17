@@ -1,6 +1,198 @@
 {
-  "updated_at": "2026-12-16T23:38:08.750349Z",
+  "updated_at": "2026-12-17T03:36:45.927260Z",
   "articles": [
+    {
+      "title": "البناء يراهن على الصينيين في طنجة",
+      "link": "https://www.hespress.com/%d8%a7%d9%84%d8%a8%d9%86%d8%a7%d8%a1-%d9%8a%d8%b1%d8%a7%d9%87%d9%86-%d8%b9%d9%84%d9%89-%d8%a7%d9%84%d8%b5%d9%8a%d9%86%d9%8a%d9%8a%d9%86-%d9%81%d9%8a-%d8%b7%d9%86%d8%ac%d8%a9-1856915.html",
+      "summary": "يواصل خصاص اليد العاملة والإكراهات التي يطرحها على المنعشين العقاريين والشركات العاملة في قطاع البناء بمدينة طنجة طرح نفسه بقوة على الفاعلين الذين يعجزون عن إنجاز المشاريع والأوراش المفتوحة في الآجال المحددة، ما يدفعهم إلى البحث عن حلول جديدة لتلافي هذه المشاكل والتحديات. ووفق اتصالات أجرتها جريدة هسبريس الإلكترونية مع منعشين عقاريين وفاعلين في المجال […] The post البناء يراهن على الصينيين في…",
+      "published_at": "2026-12-17T03:13:29Z",
+      "source": "Hespress",
+      "city_id": "tangier",
+      "topic": "general",
+      "lang": "ar",
+      "image": "https://i1.hespress.com/wp-content/uploads/2026/12/construction-7.jpg"
+    },
+    {
+      "title": "خلافات رؤية الهلال تدفع مساجد فرنسا إلى المطالبة بتوحيد موعد رمضان",
+      "link": "https://www.hespress.com/%d8%ae%d9%84%d8%a7%d9%81%d8%a7%d8%aa-%d8%b1%d8%a4%d9%8a%d8%a9-%d8%a7%d9%84%d9%87%d9%84%d8%a7%d9%84-%d8%aa%d8%af%d9%81%d8%b9-%d9%85%d8%b3%d8%a7%d8%ac%d8%af-%d9%81%d8%b1%d9%86%d8%b3%d8%a7-%d8%a5%d9%84-1856446.html",
+      "summary": "وجّه مجلس مساجد الرون بفرنسا انتقادات إلى مسؤولي المؤسسات الإسلامية بالبلاد على خلفية استمرار الخلافات بشأن تحديد موعد بداية شهر رمضان ونهايته، داعيًا سبع هيئات دينية إلى تجاوز انقساماتها وحساباتها المؤسساتية والانخراط في مشاورات مبكرة تتيح لمسلمي فرنسا استقبال شهر الصيام لسنة 2027 والاحتفال بعيد الفطر في اليوم نفسه. وحمل المجلس، في رسالة مفتوحة، القيادات […] The post خلافات رؤية الهلال تدفع…",
+      "published_at": "2026-12-17T03:00:54Z",
+      "source": "Hespress",
+      "city_id": "national",
+      "topic": "general",
+      "lang": "ar",
+      "image": "https://i1.hespress.com/wp-content/uploads/2026/12/Mosque-france.jpeg"
+    },
+    {
+      "title": "FIFA : 30 millions de dollars pour soutenir les clubs africains et de nouvelles mesures pour le développement du football",
+      "link": "https://fr.hespress.com/500700-fifa-30-millions-de-dollars-pour-soutenir-les-clubs-africains-et-de-nouvelles-mesures-pour-le-developpement-du-football.html",
+      "summary": "Réuni à Doha, le Conseil de la FIFA a validé une enveloppe de 250 millions de dollars dans le cadre du programme de solidarité lié à la Coupe du monde des clubs 2025, dont 30 millions seront destinés aux clubs africains. L’instance a également approuvé de nouveaux financements pour les associations membres et pris plusieurs […] The post FIFA : 30 millions de dollars pour soutenir les clubs…",
+      "published_at": "2026-12-17T02:54:10Z",
+      "source": "Hespress FR",
+      "city_id": "national",
+      "topic": "sports",
+      "lang": "fr",
+      "image": "https://f2.hespress.com/wp-content/uploads/2026/07/FIFA.jpg"
+    },
+    {
+      "title": "الحوادث تهدد بزيادة تأمين السيارات",
+      "link": "https://www.hespress.com/%d8%a7%d9%84%d8%ad%d9%88%d8%a7%d8%af%d8%ab-%d8%aa%d9%87%d8%af%d8%af-%d8%a8%d8%b2%d9%8a%d8%a7%d8%af%d8%a9-%d8%aa%d8%a3%d9%85%d9%8a%d9%86-%d8%a7%d9%84%d8%b3%d9%8a%d8%a7%d8%b1%d8%a7%d8%aa-1856787.html",
+      "summary": "كشف بنك المغرب عن تداعيات مالية مرتقبة لإصلاح نظام تعويض ضحايا حوادث السير على القدرة الشرائية للمغاربة، متوقعا ارتفاع مؤشر أسعار التأمين على النقل بنسبة تراكمية تصل إلى 24,1 في المائة في أفق 2030، في حال تطبيق الزيادات المعلنة من قبل الجامعة المغربية للتأمين (FMA)، بما ينذر بتزايد الأعباء المالية المرتبطة باستعمال السيارات، في سياق […] The post الحوادث تهدد بزيادة تأمين السيارات appeared first…",
+      "published_at": "2026-12-17T02:15:51Z",
+      "source": "Hespress",
+      "city_id": "national",
+      "topic": "economy",
+      "lang": "ar",
+      "image": "https://i1.hespress.com/wp-content/uploads/2026/12/accident-1.jpeg"
+    },
+    {
+      "title": "تراجع الإنتاج وضعف الطلب .. أسواق النفط تواجه معادلة صعبة في 2027",
+      "link": "https://www.hespress.com/%d8%aa%d8%b1%d8%a7%d8%ac%d8%b9-%d8%a7%d9%84%d8%a5%d9%86%d8%aa%d8%a7%d8%ac-%d9%88%d8%b6%d8%b9%d9%81-%d8%a7%d9%84%d8%b7%d9%84%d8%a8-%d8%a3%d8%b3%d9%88%d8%a7%d9%82-%d8%a7%d9%84%d9%86%d9%81%d8%b7-1856470.html",
+      "summary": "حذرت الوكالة الدولية للطاقة من استمرار المخاطر التي تهدد تعافي الإمدادات النفطية العالمية، في ظل تصاعد الهجمات على ناقلات النفط والمنشآت الطاقية في الشرق الأوسط وروسيا، بالتزامن مع تراجع الاستهلاك في عدد من الاقتصادات الكبرى، ما يضع الأسواق أمام معادلة معقدة تتمثل في احتمال تسجيل فائض في الإنتاج خلال سنة 2027، رغم استمرار الاضطرابات التي […] The post تراجع الإنتاج وضعف الطلب .. أسواق النفط تواجه…",
+      "published_at": "2026-12-17T02:00:44Z",
+      "source": "Hespress",
+      "city_id": "national",
+      "topic": "economy",
+      "lang": "ar",
+      "image": "https://i1.hespress.com/wp-content/uploads/2026/12/petrole.jpeg"
+    },
+    {
+      "title": "تفشي احتلال الملك العمومي بالفنيدق",
+      "link": "https://www.hespress.com/%d8%aa%d9%81%d8%b4%d9%8a-%d8%a7%d8%ad%d8%aa%d9%84%d8%a7%d9%84-%d8%a7%d9%84%d9%85%d9%84%d9%83-%d8%a7%d9%84%d8%b9%d9%85%d9%88%d9%85%d9%8a-%d8%a8%d8%a7%d9%84%d9%81%d9%86%d9%8a%d8%af%d9%82-1856594.html",
+      "summary": "تعيش مدينة الفنيدق على وقع تنامي ظاهرة احتلال الملك العمومي، التي باتت تلقي بظلالها على المشهد الحضري وتؤثر بشكل واضح على جاذبية المدينة وصورتها، فضلا عن انعكاساتها السلبية على الحياة اليومية للساكنة؛ في ظل ما تسببه من عرقلة لحركة السير والجولان وتضييق على حق المواطنين في الاستفادة من الفضاءات العمومية. وتحولت شوارع وأحياء بالمدينة إلى […] The post تفشي احتلال الملك العمومي بالفنيدق appeared…",
+      "published_at": "2026-12-17T01:26:22Z",
+      "source": "Hespress",
+      "city_id": "national",
+      "topic": "culture",
+      "lang": "ar",
+      "image": "https://i1.hespress.com/wp-content/uploads/2026/12/occupation-du-domaine-public-Fnideq.jpeg"
+    },
+    {
+      "title": "Sebta : L’UE débloque 82,7 millions d’euros pour l’accueil des migrants",
+      "link": "https://fr.hespress.com/500601-sebta-lue-debloque-827-millions-deuros-pour-laccueil-des-migrants.html",
+      "summary": "La gestion des flux migratoires à l’enclave espagnole de Sebta reste un défi pour les autorités espagnoles. Après l’afflux exceptionnel de migrants enregistré durant l’été 2026, l’Union européenne a décidé de mobiliser 82,7 millions d’euros pour renforcer les capacités d’accueil de la ville et soutenir les dispositifs d’assistance humanitaire. Le financement, prévu jusqu’en juillet 2027, […] The…",
+      "published_at": "2026-12-17T01:23:01Z",
+      "source": "Hespress FR",
+      "city_id": "national",
+      "topic": "general",
+      "lang": "fr",
+      "image": "https://f2.hespress.com/wp-content/uploads/2026/08/sebta_migration.jpg"
+    },
+    {
+      "title": "تولي آيزنكوت لرئاسة الحكومة يكسر تهميش اليهود الشرقيين في إسرائيل",
+      "link": "https://www.hespress.com/%d8%aa%d9%88%d9%84%d9%8a-%d8%a2%d9%8a%d8%b2%d9%86%d9%83%d9%88%d8%aa-%d9%84%d8%b1%d8%a6%d8%a7%d8%b3%d8%a9-%d8%a7%d9%84%d8%ad%d9%83%d9%88%d9%85%d8%a9-%d9%8a%d9%83%d8%b3%d8%b1-%d8%aa%d9%87%d9%85%d9%8a-1857078.html",
+      "summary": "مع تولّي غادي آيزنكوت رئاسة الحكومة الإسرائيلية، وصل للمرة الأولى إلى هذا المنصب أحد اليهود الشرقيين (المزراحيم) الذين عانوا طويلا التهميش في دولة تهيمن فيها النخب الأشكنازية ذات الأصول الأوروبية على الحياة السياسية منذ تأسيسها. ويتداخل مصطلح اليهود الشرقيين، الذي يشمل اليهود المتحدّرين من الشرق الأوسط وشمال إفريقيا، مع مصطلح السفارديم، الذي يشير تاريخيا إلى […] The post تولي آيزنكوت لرئاسة…",
+      "published_at": "2026-12-17T01:00:40Z",
+      "source": "Hespress",
+      "city_id": "national",
+      "topic": "politics",
+      "lang": "ar",
+      "image": "https://i1.hespress.com/wp-content/uploads/2026/12/Gadi-Eisenkot-2-1.jpg"
+    },
+    {
+      "title": "الإنترنت ممنوع قبل 12 سنة ومراقب بعدها.. مشروع قانون جديد بالمغرب",
+      "link": "https://le12.ma/%d8%a7%d9%84%d8%a5%d9%86%d8%aa%d8%b1%d9%86%d8%aa-%d9%85%d9%85%d9%86%d9%88%d8%b9-%d9%82%d8%a8%d9%84-12-%d8%b3%d9%86%d8%a9-%d9%88%d9%85%d8%b1%d8%a7%d9%82%d8%a8-%d8%a8%d8%b9%d8%af%d9%87%d8%a7-%d9%85/",
+      "summary": "تتجه الحكومة نحو وضع ضوابط قانونية جديدة لاستخدام الأطفال للإنترنت، من خلال مشروع قانون يقترح منع من هم دون 12 سنة من الولوج إلى الشبكة، وإخضاع الفئة العمرية بين 12 و16 سنة لشروط رقابية خاصة، في خطوة تفتح النقاش حول حماية الطفولة من مخاطر العالم الرقمي. إ. لكبيش / Le12.ma تعمل الحكومة على إعداد مشروع […]",
+      "published_at": "2026-12-17T00:22:47Z",
+      "source": "Le12",
+      "city_id": "el-jadida",
+      "topic": "politics",
+      "lang": "ar"
+    },
+    {
+      "title": "Stabilité financière : Jouahri appelle à mieux anticiper les risques et à renforcer la coopération",
+      "link": "https://fr.hespress.com/500733-stabilite-financiere-jouahri-appelle-a-mieux-anticiper-les-risques-et-a-renforcer-la-cooperation.html",
+      "summary": "Face à la multiplication des risques géopolitiques, climatiques, technologiques et cybernétiques, la stabilité financière ne peut plus être appréhendée à travers la seule solidité des établissements bancaires. Elle suppose une lecture plus large des interdépendances entre les institutions, les marchés et les infrastructures financières, ainsi qu’une capacité accrue à anticiper les chocs et à y…",
+      "published_at": "2026-12-17T00:20:45Z",
+      "source": "Hespress FR",
+      "city_id": "national",
+      "topic": "general",
+      "lang": "fr",
+      "image": "https://f2.hespress.com/wp-content/uploads/2026/03/jouahri.jpg"
+    },
+    {
+      "title": "ستيلانتس تواجه ضغوطا مالية متزايدة",
+      "link": "https://www.hespress.com/%d8%b3%d8%aa%d9%8a%d9%84%d8%a7%d9%86%d8%aa%d8%b3-%d8%aa%d9%88%d8%a7%d8%ac%d9%87-%d8%b6%d8%ba%d9%88%d8%b7%d8%a7-%d9%85%d8%a7%d9%84%d9%8a%d8%a9-%d9%85%d8%aa%d8%b2%d8%a7%d9%8a%d8%af%d8%a9-1857041.html",
+      "summary": "تواجه مجموعة “ستيلانتس” لصناعة السيارات ضغوطا متزايدة على سيولتها المالية، بعدما طلبت من عدد من مورديها تأجيل تسوية مستحقات إلى مطلع السنة المقبلة، بالتزامن مع قرارها تعليق الإنتاج مؤقتا في عدد من مصانعها بأمريكا الشمالية، في إطار مساعيها إلى خفض المخزونات وضبط التكاليف وإنعاش عملياتها. ونقلت وكالة “بلومبرغ” عن مصادر مطلعة أن أربعة موردين للمجموعة […] The post ستيلانتس تواجه ضغوطا مالية متزايدة…",
+      "published_at": "2026-12-17T00:18:19Z",
+      "source": "Hespress",
+      "city_id": "national",
+      "topic": "economy",
+      "lang": "ar",
+      "image": "https://i1.hespress.com/wp-content/uploads/2026/12/stellantis.jpg"
+    },
+    {
+      "title": "Morocco and Israel mark six years of ties with flurry of diplomatic and economic advances",
+      "link": "https://northafricapost.com/102339-morocco-and-israel-mark-six-years-of-ties-with-flurry-of-diplomatic-and-economic-advances.html",
+      "summary": "Six years after the December 22, 2020, tripartite declaration that formalized relations between Morocco and Israel, the two countries are registering a cluster of positive developments in diplomacy, trade, security cooperation, and connectivity. On December 10, 2026, the Knesset confirmed Gadi Eisenkot as Israel’s new prime minister. Born to a father from Marrakech and a […]",
+      "published_at": "2026-12-17T00:18:18Z",
+      "source": "North Africa Post",
+      "city_id": "marrakech",
+      "topic": "economy",
+      "lang": "en"
+    },
+    {
+      "title": "سعيد باي يرفض \"استسهال التمثيل\" ويحذر الفنانين من الإشهارات المشبوهة",
+      "link": "https://www.hespress.com/%d8%b3%d8%b9%d9%8a%d8%af-%d8%a8%d8%a7%d9%8a-%d9%8a%d8%b1%d9%81%d8%b6-%d8%a7%d8%b3%d8%aa%d8%b3%d9%87%d8%a7%d9%84-%d8%a7%d9%84%d8%aa%d9%85%d8%ab%d9%8a%d9%84-%d9%88%d9%8a%d8%ad%d8%b0%d8%b1-%d8%a7-1856335.html",
+      "summary": "قال الفنان المغربي سعيد باي إن اقتحام “المؤثرين” مجال التمثيل ينبغي أن يخضع لمعيار الموهبة والكفاءة، محذراً من تحويل مهنة التمثيل إلى مجال مفتوح أمام كل من يمتلك هاتفاً أو يحظى بمتابعة على مواقع التواصل الاجتماعي، ومشدداً على أن الوقوف أمام الكاميرا يتطلب تكويناً ومهارات لا تتوفر بالضرورة لدى صناع المحتوى الرقمي. وأضاف باي، خلال […] The post سعيد باي يرفض \"استسهال التمثيل\" ويحذر الفنانين من…",
+      "published_at": "2026-12-17T00:00:32Z",
+      "source": "Hespress",
+      "city_id": "national",
+      "topic": "culture",
+      "lang": "ar",
+      "image": "https://i1.hespress.com/wp-content/uploads/2026/12/2Jalsa-Bey-Tarek01.jpg"
+    },
+    {
+      "title": "Israël : Meïr Cohen, d’origine marocaine, pressenti pour devenir ambassadeur à Rabat",
+      "link": "https://fr.hespress.com/500671-israel-meir-cohen-dorigine-marocaine-pressenti-pour-devenir-ambassadeur-a-rabat.html",
+      "summary": "L’ancien ministre israélien Meïr Cohen figure parmi les candidats potentiels au poste d’ambassadeur d’Israël au Maroc, selon plusieurs médias israéliens. Né au Maroc, il aurait exprimé son intérêt pour cette fonction, alors que le mandat de l’actuel représentant israélien, Yossi Ben David, devrait prendre fin dans environ sept mois. Le nom de Meïr Cohen circule […] The post Israël : Meïr Cohen…",
+      "published_at": "2026-12-16T23:58:00Z",
+      "source": "Hespress FR",
+      "city_id": "rabat",
+      "topic": "politics",
+      "lang": "fr",
+      "image": "https://f2.hespress.com/wp-content/uploads/2026/12/meir-cohen.jpg"
+    },
+    {
+      "title": "المغرب يسافر إلى الفضاء… حكاية أسماء تجاوزت حدود الأرض",
+      "link": "https://agadir24.info/%d8%a7%d9%84%d9%85%d8%ba%d8%b1%d8%a8-%d9%8a%d8%b3%d8%a7%d9%81%d8%b1-%d8%a5%d9%84%d9%89-%d8%a7%d9%84%d9%81%d8%b6%d8%a7%d8%a1-%d8%ad%d9%83%d8%a7%d9%8a%d8%a9-%d8%a3%d8%b3%d9%85%d8%a7%d8%a1.html",
+      "summary": "بقلم:أحمد بومهرود باحث في الإعلام و الصناعة الثقافية ليس كل حضور يُقاس بالمساحة الجغرافية، ولا كل امتداد يحتاج إلى حدود مرسومة على الخرائط. فهناك أمم تترك بصمتها في ذاكرة التاريخ، وأخرى تنجح في أن تجعل أسماء مدنها وعلمائها ورموزها الثقافية حاضرة حتى خارج حدود كوكب الأرض. والمغرب، بما يحمله من عمق تاريخي وحضاري وعلمي، استطاع [...]",
+      "published_at": "2026-12-16T23:58:00Z",
+      "source": "Agadir24",
+      "city_id": "national",
+      "topic": "general",
+      "lang": "ar"
+    },
+    {
+      "title": "« غَيْثٌ » مِنَ السَّمَاءِ وَتِكْنُولُوجْيَا عَلَى الْأَرْضِ: بِغِلَافٍ يَتَجَاوَزُ 9،5 مَلَايِينَ دِرْهَمٍ…الْمَغْرِبُ يُعَزِّزُ تَرْسَانَةَ بَرْنَامَجِ « الْغَيْثِ » عَبْرَ تِقْنِيَّاتِ الِاسْتِمْطَارِ بِأَبْرَاجٍ ذَكِيَّةٍ لِتَلْقِيحِ السُّحُبِ وَمُوَاجَهَةِ الْجَفَافِ",
+      "link": "https://www.oujdacity.net/debat-article-169653-ar/%d8%ba%d9%8e%d9%8a%d9%92%d8%ab%d9%8c-%d9%85%d9%90%d9%86%d9%8e-%d8%a7%d9%84%d8%b3%d9%91%d9%8e%d9%85%d9%8e%d8%a7%d8%a1%d9%90-%d9%88%d9%8e%d8%aa%d9%90%d9%83%d9%92%d9%86%d9%8f%d9%88%d9%84%d9%8f%d9%88.html",
+      "summary": "عبدالقادر كتـــرة في مواجهة سنوات الجفاف المتتالية وتقلبات المناخ، لا يكتفي المغرب بانتظار السماء لتجود بمائها؛ بل يتحرك بهدوء لتحديث أحد أقدم وأدق برامجه العلمية. بخطوة جديدة تناهز كلفتها التقديرية 9.516 ملايين درهم، تمضي المديرية العامة للأرصاد الجوية نحو تقوية البرنامج الوطني للاستمطار الاصطناعي « الغيث »، في رهان عملي يهدف إلى ... Cet article « غَيْثٌ » مِنَ السَّمَاءِ وَتِكْنُولُوجْيَا عَلَى…",
+      "published_at": "2026-12-16T23:50:05Z",
+      "source": "OujdaCity",
+      "city_id": "el-jadida",
+      "topic": "technology",
+      "lang": "ar"
+    },
+    {
+      "title": "“الليالي” تقترب من المغرب.. 40 يوماً من البرد في انتظار المغاربة",
+      "link": "https://le12.ma/%d8%a7%d9%84%d9%84%d9%8a%d8%a7%d9%84%d9%8a-%d8%aa%d9%82%d8%aa%d8%b1%d8%a8-%d9%85%d9%86-%d8%a7%d9%84%d9%85%d8%ba%d8%b1%d8%a8-40-%d9%8a%d9%88%d9%85%d8%a7%d9%8b-%d9%85%d9%86-%d8%a7%d9%84%d8%a8/",
+      "summary": "مع اقتراب نهاية شهر دجنبر، يستعد المغاربة لدخول واحدة من أكثر الفترات برودة خلال السنة، والمعروفة شعبياً بـ«الليالي»، حيث تنخفض درجات الحرارة بشكل ملحوظ، خصوصاً خلال ساعات الليل والصباح الباكر، في مرحلة ترتبط في الذاكرة الشعبية المغربية بقسوة الشتاء ومواجهة موجات البرد. إ. لكبيش / Le12.ma تُعرف هذه الفترة في الموروث الشعبي المغربي باسم «الليالي […]",
+      "published_at": "2026-12-16T23:46:28Z",
+      "source": "Le12",
+      "city_id": "national",
+      "topic": "weather",
+      "lang": "ar"
+    },
+    {
+      "title": "رؤية جديدة بأكادير لهيكلة قطاع الموسيقى وفنون العرض بسوس ماسة في أفق 2030",
+      "link": "https://agadir24.info/%d8%b1%d8%a4%d9%8a%d8%a9-%d8%ac%d8%af%d9%8a%d8%af%d8%a9-%d8%a8%d8%a3%d9%83%d8%a7%d8%af%d9%8a%d8%b1-%d9%84%d9%87%d9%8a%d9%83%d9%84%d8%a9-%d9%82%d8%b7%d8%a7%d8%b9-%d8%a7%d9%84%d9%85%d9%88%d8%b3%d9%8a.html",
+      "summary": "الخليل العماري- أكاديركشف “تكتل سوس ماسة تسويق ترابي”، بشراكة مع “BinObin & Kasbah Sur Scène”، بمدينة الابتكار بأكادير، عن خطة عمل استراتيجية جديدة تهدف إلى هيكلة قطاع الموسيقى وفنون العرض الحي بالجهة في أفق سنة 2030، وذلك بناءً على خلاصات اللقاء التشاوري المنظم في السادس من أكتوبر الماضي بمشاركة 58 فاعلاً مؤسساتياً وفنياً واقتصادياً.وترتكز هذه [...]",
+      "published_at": "2026-12-16T23:45:00Z",
+      "source": "Agadir24",
+      "city_id": "el-jadida",
+      "topic": "culture",
+      "lang": "ar"
+    },
     {
       "title": "اكتظاظ وخصاص في الأطر والتجهيزات.. وضعية مستشفى بني ملال على طاولة وزير الصحة",
       "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBkaFVkbTVlNTJoUE5zeWxpYjNDYWJwRVJYdGdJZ0tvZEV5MmxDcXpGRGY0SVFJUkFMQXlNRUplOFJvcDA?oc=5",
@@ -10,6 +202,17 @@
       "city_id": "beni-mellal",
       "topic": "society",
       "lang": "ar"
+    },
+    {
+      "title": "وثيقة تحث على صون الذاكرة التاريخية",
+      "link": "https://www.hespress.com/%d9%88%d8%ab%d9%8a%d9%82%d8%a9-%d8%aa%d8%ad%d8%ab-%d8%b9%d9%84%d9%89-%d8%b5%d9%88%d9%86-%d8%a7%d9%84%d8%b0%d8%a7%d9%83%d8%b1%d8%a9-%d8%a7%d9%84%d8%aa%d8%a7%d8%b1%d9%8a%d8%ae%d9%8a%d8%a9-1857063.html",
+      "summary": "دعا “إعلان الناظور” للشباب المشاركين في الدورة الأولى لهذه الفئة من أجل السلام، المنظمة على هامش المهرجان الدولي لسينما الذاكرة المشتركة، إلى تعزيز صون الذاكرة التاريخية وفحصها بشكل نقدي ونقلها بمسؤولية، بما يضمن استناد السرديات التاريخية إلى الأدلة، والاعتراف بتعددية التجارب المعيشة واحترام كرامة الأفراد والمجتمعات المتضررة من النزاعات والظلم وانتهاكات حقوق الإنسان. وأكد الإعلان […] The post…",
+      "published_at": "2026-12-16T23:30:30Z",
+      "source": "Hespress",
+      "city_id": "nador",
+      "topic": "society",
+      "lang": "ar",
+      "image": "https://i1.hespress.com/wp-content/uploads/2026/12/festivale-cinema-nador.jpg"
     },
     {
       "title": "Dune: Part Three review – One of cinema’s greatest trilogies is brought to a breathtaking close",
@@ -90,6 +293,28 @@
       "city_id": "rabat",
       "topic": "sports",
       "lang": "ar"
+    },
+    {
+      "title": "Morocco issues orange snow alert for four provinces from Thursday evening",
+      "link": "https://fesnews.media/323983/morocco-orange-snow-alert-midelt-beni-mellal-azilal-al-haouz-december-2026/",
+      "summary": "Morocco’s General Directorate of Meteorology issued an orange alert on Wednesday, 16 December 2026, forecasting 8 to 12 centimetres of snow at higher elevations in Midelt, Béni Mellal, Azilal and Al Haouz provinces. Bulletin No. 2026/241 applies to elevations of 2,000 metres and above, from... Read the full article on the original source: Fes News Media",
+      "published_at": "2026-12-16T23:13:56Z",
+      "source": "Fes News",
+      "city_id": "fes",
+      "topic": "general",
+      "lang": "fr",
+      "image": "https://fesnews.media/wp-content/uploads/2021/01/LA-NEIGE-AU-MAROC.jpg"
+    },
+    {
+      "title": "Taounate education directorate warns teacher over publication of pupils’ images",
+      "link": "https://fesnews.media/323982/taounate-education-warning-pupil-images-december-2026/",
+      "summary": "The provincial education directorate in Taounate said on Wednesday, 16 December 2026, that it had issued a warning to a teacher for publishing photos and videos of pupils without the required prior approvals. The decision followed a written apology in which the teacher pledged not... Read the full article on the original source: Fes News Media",
+      "published_at": "2026-12-16T23:13:50Z",
+      "source": "Fes News",
+      "city_id": "fes",
+      "topic": "society",
+      "lang": "fr",
+      "image": "https://fesnews.media/wp-content/uploads/2026/02/Drone-Police-10.jpg"
     },
     {
       "title": "أكادير : لحوم مجهولة المصدر وخطر صحي يداهم زوار تغازوت.. مطالب بتشديد المراقبة على عربات المأكولات",
@@ -2727,6 +2952,16 @@
       "lang": "fr"
     },
     {
+      "title": "Déchets à Casablanca: un marché de 1,2 milliard de dollars en ligne de mire…",
+      "link": "https://www.challenge.ma/dechets-a-casablanca-un-marche-de-12-milliard-de-dollars-en-ligne-de-mire-328187/",
+      "summary": "Le projet porté par la coentreprise entre le groupe émirati BEEAH et le holding marocain SOMED marque une nouvelle étape dans l’implication du secteur privé dans le traitement…",
+      "published_at": "2026-12-16T19:00:00Z",
+      "source": "Challenge",
+      "city_id": "casablanca",
+      "topic": "economy",
+      "lang": "fr"
+    },
+    {
       "title": "Omaha moving to Missouri Valley Conference in 2027 after decade-plus in Summit League",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRjZwX0ZhYy1HY1poWkd3VzJmV2FvY1FMWklBa2g1Y2R0MjJvclItMXMzMHE1dGZTdnhFZEZDdXh5Qld4LUtRWnBGdzctRWZ1M2VSZlR5WlZUeDhIWHM5dmg1U2hMVVBudjRlNmFsczJrNm5kYjMta3loQlg1bTNjMGhXSVhyY1VUMHZ3bm1sSQ?oc=5",
       "summary": "",
@@ -3200,6 +3435,16 @@
       "lang": "fr"
     },
     {
+      "title": "Morocco delays inflation targeting to January 2028",
+      "link": "https://northafricapost.com/102342-morocco-delays-inflation-targeting-to-january-2028.html",
+      "summary": "Morocco’s central bank has postponed the introduction of inflation targeting from the start of 2027 to January 2028, governor of Morocco’s central bank Abdellatif Jouahri said. The technical preparations for the reform are complete, including a white paper drafted by the central bank, Jouahri said after the final quarterly meeting of BAM’s board for 2026 […]",
+      "published_at": "2026-12-16T18:19:11Z",
+      "source": "North Africa Post",
+      "city_id": "national",
+      "topic": "economy",
+      "lang": "en"
+    },
+    {
       "title": "أول قرارات الاستيطان في عهد \"آيزنكوت\".. إسرائيل تُصادق على 3028 وحدة بالضفة",
       "link": "https://news.google.com/rss/articles/CBMizgRBVV95cUxNX2YyazVkSEZSclY2eWlfdWpTX19ZbGtEU0FMSy1ybnFGdkZRY1dpd2JUVjVsS0o5QUpRWW9URUxHbjlxVGxVUF8wN3ZKLTUwdmdhdDBhZGp4Z3VhSE5zRng5TEE1TTBWM09TYjg2QkJva0Nva2h1eFUzZ2p6N0JBaUxzUTdYREZxMHlhdXd2NDNBYWFxNmtsOGh0ZGpQS056NGVSZERxRVl2Mk5GcHJqMjlRbTAxcUFKNkl4TGNJOXRKUmtwNUJmN19YZDVxQVZTVzhjbGVaOFkxLVQ5akxDSmNzQkM4QnU5a0JKSENEa09JaTRXcTBXUlBlU1lrWFFxbGxmQU9jVkN3bU15Vmk0Vl9TT3NsQmhlc0otRkZqR1BKX0RFaTd4SGlCSTBKRGZyNE4zTnBSTTFhb0ppQTRxVVBfSTZuNkU2eEFNaGtiRXJIUHdMWTZWU0o5c0N0Rl9tOWR5MDdtLXgtLWV4NDFZTVJ4MTJ5VG10YTRoWGhpU3Q2S2JfTmZoQkhPaS1PdW5hZmtzNHlyTWd4NURyTWp6bnBMMkpjRTNWX244RUk3bXVHbHc2UFFLZ3BHeHFuVGFuTkhNc3lhcnVQM2tUeHNFXzBka0xlYnI0MmZsZUdRM2dLWDZOdklISndaX2hudjRhb1o4WUFTZjBmWjhmTUoyZjI5S2MtTU1BNGc4OUJyVUdXTjExTWdVQnQwWHh3M3BrQ01MSmJmMTdmb3ZWTFZVQmpTZkVjVmwtb2hLREdkcm9FSGpwekM4TDZ0SEYyZ9IB0wRBVV95cUxOM1p2R0RfUmd2SExlWDNIUk1HZ09FUzBIRHJnZGJOZV83ZndsSU13Q0lvVi1FbFZqSzBqem5HNnljOUk5MHpBVGJnRHlqdnF0bHN5ZVpWQnFjOVNYNDAwX1k5aFl3Q1J1SkVPNk05QnNpdUlFNDc1VnFiQktaNDBvc3ZnRW1RcFpwLUpCUXVkZVJPaXd6TXZ3YVNzV0tZRVNKMXI1a2I1dG14eFBjQWdCaWtycWJkR24tdEg5b21mRVQ0TlhLdjQzb2xVb3B1ZW1MMmpBbjJ2SFV6NWtLVVRNWjIyU3NEUFlUbkdobTd5RFlaVWVJSTdoZlRfbktHSXd6emlSWHhpSXc4RWh3RU4xRkVpTUJTMmRWZERfT3VtMVlDdk9oLWlLTmhnVV81RXFySnV1NGVRZDJPaXlyNXE3XzRpRnFQTVlRTEZybFRzTHd6UGJRcWVoMHB3amJzZDdKcTdnQUQ4UWRHTjd0VXNQQVZhLXpOd3NXSmkyV1N5ODd1VHBoSEhxQnE3T1Z4SlkzMFJ6MUhvVUF6dDJtckFHUHpyRE9LUXE3YzhxSHlxbWFvT1AzOW1lOTY4b1M2MC1UdWlNRVZCYUVuX2l4NUJGRUlwZTliRmdtNGxNYTFaOFg5Y3FsX2NDSGZJd0FtUEZGZ3YzQ21fUm9YbGdlUVZ1YXA2Vi1HVzRkdE1adktQdXd3VW90emhHYjhZTHJTM1FxTDUzQ2l5bHRIZWFsRERrS21zUGVFM1JQMENxaW1BczNkenZHVkJ5NFBtelZDeXZ4TnVj?oc=5",
       "summary": "",
@@ -3259,6 +3504,16 @@
       "city_id": "rabat",
       "topic": "justice",
       "lang": "ar"
+    },
+    {
+      "title": "AnfaPlace : Aradei Capital rachète le centre commercial",
+      "link": "https://www.challenge.ma/anfaplace-aradei-capital-rachete-le-centre-commercial-328192/",
+      "summary": "La foncière marocaine reprend l’un des actifs commerciaux emblématiques de la Corniche casablancaise, mettant ainsi un terme à cinq années de tentatives de cession par le sud-africain Grit…",
+      "published_at": "2026-12-16T18:10:37Z",
+      "source": "Challenge",
+      "city_id": "national",
+      "topic": "general",
+      "lang": "fr"
     },
     {
       "title": "US prosecutors re-file child sex abuse charges against actor Timothy Busfield",
@@ -3915,6 +4170,17 @@
       "city_id": "national",
       "topic": "sports",
       "lang": "ar"
+    },
+    {
+      "title": "Startups: la Fondation Al Mada inaugure la plateforme IMPACT M",
+      "link": "https://www.challenge.ma/startups-la-fondation-al-mada-inaugure-la-plateforme-impact-m-328180/",
+      "summary": "La Fondation Al Mada a inauguré, mardi 15 décembre 2026 à Casablanca, IMPACT M by Fondation Al Mada, une plateforme entièrement dédiée à l’accompagnement, à l’accélération et au…",
+      "published_at": "2026-12-16T17:32:17Z",
+      "source": "Challenge",
+      "city_id": "casablanca",
+      "topic": "general",
+      "lang": "fr",
+      "image": "https://www.challenge.ma/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-16-at-16.35.47-1024x682.jpeg"
     },
     {
       "title": "فيديو | ترمب: لدينا كاميرات على كل باب في جبل الفأس بإيران",
@@ -4716,6 +4982,16 @@
       "image": "https://www.lesiteinfo.com/wp-content/uploads/2026/09/Regragui-660x330.jpg"
     },
     {
+      "title": "Abdellatif Jouahri appelle à accélérer le développement des néobanques",
+      "link": "https://www.challenge.ma/abdellatif-jouahri-appelle-a-accelerer-le-developpement-des-neobanques-328178/",
+      "summary": "Le Wali de Bank Al-Maghrib (BAM), Abdellatif Jouahri, a appelé, mardi 15 décembre à Rabat, les banques marocaines à s’inscrire davantage dans la dynamique de transformation numérique et…",
+      "published_at": "2026-12-16T16:45:00Z",
+      "source": "Challenge",
+      "city_id": "rabat",
+      "topic": "technology",
+      "lang": "fr"
+    },
+    {
       "title": "سطات /بنسليمان.. تعزية في وفاة أخ عبدالواحد بلعيساوي المسؤول السابق بنادي شباب المسيرة…",
       "link": "https://news.google.com/rss/articles/CBMixAJBVV95cUxQMUpQdkp6TWo2aEp3dkoxNnpZXzBZUXhZQ05rU0V5eThYQy1ZTGJycTc2SGZQYVVySVpFa1RYUXVUV2Qxbms5bGdrdkE3OW9ueXhCckZLdVBwZW5rakdFM09XVzczZHhnZlRlS3pqR01uXzdPQTNsd1l1WWZMSTZEakVfVnFJcXo0LWk1Mk9TcW1lbm1SZVY0amc3am1FeTJjVHIyMlA3bFRoQlpqWk84R0tfVXV6Mm9oUVpwc0dUbkVaemxDUFBtOXFFRlBSanVyR2VZcmhPNWRIUmhIZEJvZHEwX29oc2haRGIxcUFNMldYQ0s2Y1FNbWZ1RGctcHYwdE5QV3RVRU5CdzRfUDF1d1R2bEgtalZGUy1vcjNQX0ZTVWNjZGZ6am92SHFQQmVaZy1yN19UR1ZVNy1TWHRxNEFFYmc?oc=5",
       "summary": "",
@@ -4815,17 +5091,6 @@
       "city_id": "fes",
       "topic": "general",
       "lang": "ar"
-    },
-    {
-      "title": "FIFA : 30 millions de dollars pour soutenir les clubs africains et de nouvelles mesures pour le développement du football",
-      "link": "https://fr.hespress.com/500700-fifa-30-millions-de-dollars-pour-soutenir-les-clubs-africains-et-de-nouvelles-mesures-pour-le-developpement-du-football.html",
-      "summary": "Réuni à Doha, le Conseil de la FIFA a validé une enveloppe de 250 millions de dollars dans le cadre du programme de solidarité lié à la Coupe du monde des clubs 2025, dont 30 millions seront destinés aux clubs africains. L’instance a également approuvé de nouveaux financements pour les associations membres et pris plusieurs […] The post FIFA : 30 millions de dollars pour soutenir les clubs…",
-      "published_at": "2026-12-16T16:40:10Z",
-      "source": "Hespress FR",
-      "city_id": "national",
-      "topic": "sports",
-      "lang": "fr",
-      "image": "https://f2.hespress.com/wp-content/uploads/2026/07/FIFA.jpg"
     },
     {
       "title": "A la CGEM, Fouzi Lekjaa et le patronat vent debout contre le protectionnisme européen",
@@ -5920,6 +6185,16 @@
       "lang": "ar"
     },
     {
+      "title": "Made in Europe: Erdogan s’élève contre l’exclusion de la Turquie",
+      "link": "https://www.challenge.ma/made-in-europe-erdogan-seleve-contre-lexclusion-de-la-turquie-328172/",
+      "summary": "La Turquie ne peut être exclue des politiques industrielles de l’UE, a dénoncé mercredi le président turc Recep Tayyip Erdogan, critiquant le projet « Made in Europe » qui concerne…",
+      "published_at": "2026-12-16T15:50:11Z",
+      "source": "Challenge",
+      "city_id": "national",
+      "topic": "general",
+      "lang": "fr"
+    },
+    {
       "title": "Transport routier : bientôt une plateforme numérique et un contrôle digitalisé des temps de conduite",
       "link": "https://telquel.ma/instant-t/2026/12/16/transport-routier-bientot-une-plateforme-numerique-et-un-controle-digitalise-des-temps-de-conduite_2023291/",
       "summary": "Le ministère du Transport et de la Logistique et la Caisse de dépôt et de gestion (CDG) planchent sur la mise en place d’une plateforme numérique nationale dédiée au transport routier et d’un système national de chronotachygraphes numériques pour moderniser le contrôle des temps de conduite et de repos des conducteurs professionnels. Ce qu’il s’est...",
@@ -6611,6 +6886,17 @@
       "city_id": "casablanca",
       "topic": "general",
       "lang": "fr"
+    },
+    {
+      "title": "Le chinois LEPAS fait son entrée au Maroc avec deux SUV [Vidéo]",
+      "link": "https://www.challenge.ma/le-chinois-lepas-fait-son-entree-au-maroc-avec-deux-suv-video-328164/",
+      "summary": "Filiale d’Aksor Mobility, SuperNova a récemment inauguré son premier showroom au Vélodrome de Casablanca. Conçu comme un véritable lieu de vie et d’expérience, cet espace marque également le…",
+      "published_at": "2026-12-16T15:17:42Z",
+      "source": "Challenge",
+      "city_id": "casablanca",
+      "topic": "general",
+      "lang": "fr",
+      "image": "https://www.challenge.ma/wp-content/uploads/2026/12/LEPAS-team-1024x682.jpg"
     },
     {
       "title": "Un ex-étudiant en chimie montréalais aurait vendu un opioïde ultrapuissant sur le dark web",
@@ -7701,6 +7987,16 @@
       "city_id": "national",
       "topic": "sports",
       "lang": "en"
+    },
+    {
+      "title": "Made in Europe: le Maroc face au mur européen",
+      "link": "https://www.challenge.ma/made-in-europe-le-maroc-face-au-mur-europeen-328100/",
+      "summary": "En voulant reconquérir sa souveraineté industrielle face à la Chine et aux États-Unis, l’Union européenne (UE) change les règles du jeu. Avec l’Industrial Accelerator Act, Bruxelles entend privilégier…",
+      "published_at": "2026-12-16T14:30:00Z",
+      "source": "Challenge",
+      "city_id": "national",
+      "topic": "general",
+      "lang": "fr"
     },
     {
       "title": "Gadi Eisenkot rencontre l'ambassadeur des Emirats arabes unis pour discuter de coopération stratégique",
@@ -8856,6 +9152,16 @@
       "lang": "ar"
     },
     {
+      "title": "Cyril Marchand: «Nous voulons faire du désert de l’Oriental une destination internationale du trail»",
+      "link": "https://www.challenge.ma/cyril-marchand-nous-voulons-faire-du-desert-de-loriental-une-destination-internationale-du-trail-328158/",
+      "summary": "Dans cet entretien accordé à Challenge, Cyril Marchand, fondateur et organisateur de La Boucle de l’Étoile, revient sur le bilan de la deuxième édition de cette aventure dans…",
+      "published_at": "2026-12-16T13:27:38Z",
+      "source": "Challenge",
+      "city_id": "national",
+      "topic": "general",
+      "lang": "fr"
+    },
+    {
       "title": "[Tribune] Usagers de la santé mentale : quand la plainte n’est pas un symptôme",
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZmdoNnBORnd1NDBRLVl0MlpXcnV1WmduNDRub2k5aXhqS0c3X0V3d3prbnNadGtOaG5DY1kzblZ3blZjWHJYd0VqWnh2RGxSU0ptQkpOQXBmQ2Y0WnAtNEJETmhCUVh0VUV6OUlBVkJManBYbnRrOVRVWjFNX1ZSV1kzOTZKaUJnVXZJVWc1MXdncXZtWTRYTndudm1Ba3dqbEEtRDFVbTRKYzY0QXR3VG96RUpjTXBVZkE?oc=5",
       "summary": "",
@@ -9229,6 +9535,16 @@
       "published_at": "2026-12-16T13:10:31Z",
       "source": "Challenge.ma",
       "city_id": "kenitra",
+      "topic": "economy",
+      "lang": "fr"
+    },
+    {
+      "title": "ONCF: le programme d’investissement passe à 134 milliards de dirhams",
+      "link": "https://www.challenge.ma/oncf-le-programme-dinvestissement-passe-a-134-milliards-de-dirhams-328154/",
+      "summary": "Le programme d’investissement ferroviaire au Maroc s’élève désormais à 134 milliards de dirhams (MMDH), incluant les 96 MMDH dédiés à la réalisation de la LGV Kénitra-Marrakech et une…",
+      "published_at": "2026-12-16T13:10:31Z",
+      "source": "Challenge",
+      "city_id": "marrakech",
       "topic": "economy",
       "lang": "fr"
     },
@@ -10604,6 +10920,16 @@
       "lang": "ar"
     },
     {
+      "title": "Rabat/Budapest: la diplomatie marocaine en marche",
+      "link": "https://www.challenge.ma/rabat-budapest-la-diplomatie-marocaine-en-marche-328079/",
+      "summary": "En visite de travail à Budapest, Nasser Bourita a rappelé les bases d’une coopération saine que l’on peut définir comme une volonté commune de deux États visant à…",
+      "published_at": "2026-12-16T12:00:00Z",
+      "source": "Challenge",
+      "city_id": "rabat",
+      "topic": "economy",
+      "lang": "fr"
+    },
+    {
       "title": "قطارات الاتحاد تتحول إلى دودة رملية عملاقة في قلب صحراء ليوا بأبوظبي",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMUFiX1dkZjV1Qzl5VzdNYWQzZUwyTFBEZm5lTXhCeV90MEV0QzJsTm92RWZKa0hBY29jdllzZVB5MkxucXdqR2FuUE1jZy0wQmFlOHE3dmFta0JKT1JscjRWOHRpWkkwMWFCZlUyRFE4VDJBM1o1SEZsamJoRC1ZTmktbkR3OFM5RGFSZXVUcktEa191cFhRcGFsc1gyOUY0cVFqdEtJX0RlZ2VMa0dmNkdRMFc?oc=5",
       "summary": "",
@@ -11635,6 +11961,16 @@
       "lang": "fr"
     },
     {
+      "title": "Moul Hanout: le banquier de quartier que personne ne finance",
+      "link": "https://www.challenge.ma/moul-hanout-le-banquier-de-quartier-que-personne-ne-finance-328103/",
+      "summary": "Quelque 80% du commerce de distribution, 250 000 points de vente, des milliards de dirhams de crédit informel accordés chaque année. Le hanout est un pilier de l’économie…",
+      "published_at": "2026-12-16T11:06:20Z",
+      "source": "Challenge",
+      "city_id": "national",
+      "topic": "economy",
+      "lang": "fr"
+    },
+    {
       "title": "Mondial 2030 : le Maroc aurait proposé trois stades supplémentaires à la FIFA",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZnVyeDBSQnktclBNTDlQZVpHWFJCOEh6UmpCTlhpb3huekRRRm5YN2xRUnJpQzhkcFRzTldyYVlWdS1qX09ESjBuX0FCa0Z3d2xHbGV5d3QwalJkRmxYNXMyWkxzaXo0N0RUQmJVZmFDbWVQMXJDSkV1T2xuSlM0MEkxT1BYdlN1UTRKSE5DZjFIV2FqemRsM1FHVzBCXzk1?oc=5",
       "summary": "",
@@ -12422,6 +12758,16 @@
       "lang": "ar"
     },
     {
+      "title": "L’informel, l’industrie et l’import au cœur d’un échange entre la CGEM et Fouzi Lekjaa",
+      "link": "https://www.challenge.ma/linformel-lindustrie-et-limport-au-coeur-dun-echange-entre-la-cgem-et-fouzi-lekjaa-328145/",
+      "summary": "La Confédération générale des entreprises du Maroc (CGEM) a reçu, mardi 15 décembre à Casablanca, le ministre de l’Économie, des Finances et de la Performance publique, Fouzi Lekjaa,…",
+      "published_at": "2026-12-16T10:29:26Z",
+      "source": "Challenge",
+      "city_id": "casablanca",
+      "topic": "economy",
+      "lang": "fr"
+    },
+    {
       "title": "Nouveauté Auto : SuperNova lance LEPAS au Maroc",
       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9VdTNZUTJLQmpRYmVXbFZwdmNkZGFUZG1iTEhDcHpBMkZqRGw1YzFnNWc0ZUFDSEZtOHNBMUhpUzlCdEw3cVlaVG5HRXBhWGoxYnR0S1RnQ3R3dHdRMEVOS1RXZlItaS1Cd2d5eWtB?oc=5",
       "summary": "",
@@ -12986,6 +13332,16 @@
       "city_id": "kenitra",
       "topic": "general",
       "lang": "ar"
+    },
+    {
+      "title": "Les cimentiers déplorent la hausse de l’IS, appellent à «l’équité» fiscale",
+      "link": "https://www.challenge.ma/les-cimentiers-deplorent-la-hausse-de-lis-appellent-a-lequite-fiscale-328142/",
+      "summary": "Tout en prenant acte de la hausse à 40% de l’impôt sur les sociétés (IS) pour le secteur dans la loi de finances 2027, l’Association professionnelle des cimentiers…",
+      "published_at": "2026-12-16T10:00:59Z",
+      "source": "Challenge",
+      "city_id": "national",
+      "topic": "general",
+      "lang": "fr"
     },
     {
       "title": "العثور على أستاذ جثة هامدة داخل فندق بخريبكة",
@@ -22434,46 +22790,6 @@
       "lang": "en"
     },
     {
-      "title": "A dead NASA Mars orbiter could help find a 'holy grail' in the search for Red Planet life",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOanZIc1JCZElHOEtqSHVzSFJVYjhCMklDbXZCd1RET0lmMUhSWkVsWG5KcXB4UEoyZVByamVMdDNuWmpRT2FUMXN1VndIZm1feERrMnY0cUkzR1lWV1hPWFA2X211eE1UaUJTQndzSzdtcW5xMmVKTUYxWXZ6TjRYLWtsNTB3VlZ1aXlBWFFrYnhEdktyOG1oZnBZQVZPODBNNllycnY2LWFVam5zQ2ROb1ViUVFud1RIS096cEluaEl6Zw?oc=5",
-      "summary": "",
-      "published_at": "2026-12-15T22:00:00Z",
-      "source": "Space",
-      "city_id": "national",
-      "topic": "technology",
-      "lang": "en"
-    },
-    {
-      "title": "برج القوس.. حظك اليوم الأربعاء 16 ديسمبر: دقة والتزام",
-      "link": "https://news.google.com/rss/articles/CBMiqANBVV95cUxOeFBGTWFvM2pMdnU1eDdvYVQzRmp4ZkNHS0ZSclFSSXVsbVo3SVBzc3p4aFczZlZpTzNaRnFEeC11MEFYaHVQSWZ2Y1drck1YcVNFUURsQ1hPekNraWVsYjdzdnhGdDdYY1BCeU9Gb2hCLXg0TFRKZm1yUWh2MDVGT1FSZkw1aE5iamREcnIxMTdKQ0c1cG5xV1NhODFvNUxUUjF1LVhBMTZwSVYyU0NnR19kNFlBeFhjU0tpNUt0aXdZc25vMDlYNVZUMEdwSVlMcFFaMWItX0JPR3ptTEFmRjl5bTg4WXZobGlUN0VlYkM2STFfSlNTa053SllMZS1ZajVrVHJpdjQ2dWxaZzN6aWF3Q3Z0VWpwYkh1MXVrLWhwM0NxVjZiV19kaGU0ZS1WbEtnZU02X25uMm5yZ2lGTklMYlFqeDVwNGM4dWlSQm1zQWZNUnBqV1pHdnRLM2VTNlNuU3hScE1jWWhfVkt2R2NCeFZKeXF1OEFyMTNZRGRZQnY2ZFhRNjVBRDdQUFhtSUU1cUVRMEhUWl9jVkhydGNpamgzMnNY0gGjA0FVX3lxTE9Ucnh0X1RyU0d3ckpaLU9PdlJGbzFIUFhKQmpyd3pENjR0R2trQ1kyMEFmM3pfRk1keEpkRmw0QUJleDJzbEVQUWthTlJScC1yb2docV9qeENPMTk3VHUtbmI4NnNwRmFOdUU3OFg2ZkZ5RGxxaktEN19YcEVWdE52MXBBT2VYVzJFY0ZwYmVGR0Q0SjEzbjgxdVFINFp1a09BZ2ZhVkFaQ0pMWnN3VENqSWcwRndWMW5rU0dKemNBc1dIQmJtQWh1M1VUYkc0T2FvTUpyV3lPa3pEUXQ3YmN2OHNvM21hdHhSaW44UUx4eXZqY1RpYlBmZnhKR0RtbkZ0YkFtcXlKdXFwbWlKTGd1M3IzY0hQZGttaWFud2VncHloNlQ0VUZkV29aaFZiVVpWZllTbGp1STZCQWNaMEdfdDZMS2FVVGllSHpHNFlaekRuOXVJcG1Hd0s1cm5GSnMxcDAzVGNZaXU0UVRYQWpQdzRKZjNfblo1SzhRNnhOWE42enpYYTMtSmdOUEU5WmdVX2RFVXRDaG0yT3hGbkMxU3cw?oc=5",
-      "summary": "",
-      "published_at": "2026-12-15T22:00:00Z",
-      "source": "اليوم السابع",
-      "city_id": "national",
-      "topic": "culture",
-      "lang": "ar"
-    },
-    {
-      "title": "ارتفاع أم استقرار.. آخر تطورات أسعار الذهب اليوم الأربعاء 16 ديسمبر 2026",
-      "link": "https://news.google.com/rss/articles/CBMi4gNBVV95cUxPeV9LRGx3OGpNSEdvWDlpdk50LTYxSlNaUWdkNnhrQzhwLTRZczdwVDRZSHFfRmNkejFnOEJncjFTNXNTNURsdE9IYXV3UGxSRFgycG8xeDFuNjRGRWEzajJ0M3pDa0wtdFNJOUZsaGpTMU1CekZLTTFyYnJGdWEzc0dHT2JidlpTUGw5WUVHV2x5ZklrVXV1MzFVR2s1dUxRNFljVk9TdFVtY25sSXB1X2wxWHVMcDU0cnNhRFdqV3ZGSU5SdFJZeUkyY3pjMFRyVU5yR3VQTXhOX3FQVWM0bFdiTGZxbzN6eEZlcUl5VFBqaUF0aWhtSGNTMnNFWWFQNkZmZzlGWkRyc1JXclRoV2xxQ3Zkazh3c05DLVdCOUJiSzd2dG5ycFRfMUVLLUhReTVUSUI5TXN4cWJpQXNiQ21majNfVnljcktEdkNHZHVkaXdjTENfVnFuOWFUeUdjOHZOckFVLTZYUGxhMFJFSHFXUjFZcnNHX2JSZUZpSnRTNkIyWXZMc0F3WlFhRkZBeHBBZ2FXUmdGUTBTUjlpdUtZbmdoNzZTZlpFLWJWcjdkSmNmajV0NHNfQ1Z4Z1RsOVZkUXprZUQwZ1daVnN3eE91S3FwUG1CZnBNUnN5bVdlZ9IB3ANBVV95cUxPRm82bFYyb0NDTnVVc2VReE02ZTRxZi00RWVYcUx6QjBITUY1TmVKUVJpZkZLNUM1Z0NlLXp3VjdiWVlPeXQxdXB6UExOOWF5ZGdmbnBoTjJkM3llRVh6TnI4Zk0yMjdZYmxST0VZdkp0eHFqMGc0STA3bktZMDBub0hBNFJDZmMtNlpnWlRwd3ptYmN6WXllS0dEbG1Wam0wVl9jSHgtOFFsdTl3bW9IMk9DdHpucGN2YkZQaWF6U2xpMVRCTk56WUtrUlo5ZjdXaFlMOXNMUUVGNmNJN2xUUUlpQzF2VHBQUnFFYzhMWENOOGlrTV9PZnp1Vm5CRW05RjQ5SW1jSHJaZ3V2a19jT0VxM0pzdVlSQzN6dnVyTXlQSFpFanh1eW01MlZnbll1UHJCckR1M1dvRFBuNlhzZ1puaTYtRTJKaHJNU0lCV29ZLVdLNzdYUDdJMUVtc19ibkl1aDRIRkxQMHpiUE5wbmtQdkdWYkVPeDlTNTY5RWpPYkJXQW9wdzJ4WkdCUTQ0SWlqTTZOeVVyWnJxY093YnJTQ2dMb25iNzU0TmswUEVENXliWEY0REdHaGp2bWZEWndhdENZQXpRV2haTkJhMFVPY08zMkZjb1BxXw?oc=5",
-      "summary": "",
-      "published_at": "2026-12-15T22:00:00Z",
-      "source": "اليوم السابع",
-      "city_id": "national",
-      "topic": "economy",
-      "lang": "ar"
-    },
-    {
-      "title": "ثبات سعر الدولار مقابل الجنيه فى البنوك اليوم الأربعاء 16 ديسمبر 2026",
-      "link": "https://news.google.com/rss/articles/CBMi2gNBVV95cUxQRno0LXZ5dUhIMkt0R21RczZpRElWVUxpRU40OE55dnZPZHVfMGdzWkxUcmlucjJFS0Z0ZmRlektrZl9uWXlqMDBCMkltRm82TW1VSGtCX2ZSamMtamxmbDJqQmpxQ3JWR0R0MzFTZk40Z09NN0dCUjJCUHJnUDEwVWxWQXZjcWJVTDQ2a3R4RDNvVldQZTNiWEY2NTIyazhDNkh6Tk1pUVFGZ1FkYjlveWM3WXNqVm1VeW4zcmZJWnJ2czVkRzFGWnRlcTBnT2g3WmtXZUhIeXVwUTBsR3dIQV96YWJmUDIyWVhOc2czNjM5VjBQNFRUX016Z2Y1OG83VW5fRFZnMlVhblJyUWFKSUkxU0pheDRtajFSR0xONGlUaTVLV1hrbDRUWEd6My00dHVYS3FKVlVMYkVIRkJVZFhIU1pLQmJqLUJHa24tVDl1UHR1TmVZSjd5T0diTk9hcWFHNGZQYkM4Q2N2akpiaDZ6ajVhNkx3RDFYb0JlYW84M1M5RDIyUngzRmJUZVhObVh1OC1FeVltakV4V203SVJNWDhxVmZ5NkttTjlhbkpTY0dUV09IQW9lVVFWZUNqUG14N1I0X1RsYmhSMXltdHY1bnRxLW5xa2fSAdQDQVVfeXFMTUc1VlM1T3RhOVVJUTEyNk5YbDg2VWtqZ2NFQ2lGN3lXR0dJcUh5WElsb0dfUXByclcyZUx5aUNqVGs5bXJjaHlORTVGMTNpNDROdHFRRFdIT2pIbUhwYkxDSjl3dU96QWJQYkZwQnM1UDJYVl9XNmRPbWFwdXJ4aGlNLW9aSDVTaV9JLUdOY3R6SEtjbFlXZ25jaU9FQXZCS3JfUEIzeTMyX01NbmFkeE0yRDBWYXE4UTl4Z3NyQkRsbC1yLWRUMV9jcV9iclBjR0VvSndyNXV4Wk5KcXRkc21QYmVrUUpKTDdXVVBEUENpS3l0Mk9sUlFGU0dDcy1QcENYSDB0RTBENi1KRERyc1pSQUgybF93bjdDSHZWUWhMeVlzVEpoRU1RVUJHV0FYejZzaURrZERfcVQ1TkRDakZYeXFIX3c3Y0d5b2VLY05pRE5NcXM2WW1iSW1IaGNub1FOdF9HMC11TXVUUS1EVHppc2NJNThNaVJPamJuY1JESHE0VGxETldWWkFubGVVeVpza2d3Z0xOMFN6blZkaDlmRVNhalhNd01LN3ZEYkJQSXYyRng3ZndFQzNYbHhxeU1EOEZjV0NoMWtMM3V4UUF6U3Vy?oc=5",
-      "summary": "",
-      "published_at": "2026-12-15T22:00:00Z",
-      "source": "اليوم السابع",
-      "city_id": "national",
-      "topic": "economy",
-      "lang": "ar"
-    },
-    {
       "title": "Dakhla : L'investissement dans la santé, un levier essentiel d'inclusion sociale et de développement humain (experts)",
       "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPdUp6WG5NMjAxZUp6NWtXeHd2U0FSVXVTUjhYNXlLTkVDNVpwbEI4ekpnWDdWMDFfRm5vcmFrQjVsUl85ZDRWSkpqa3gyLUFCVDl5eWtvc0F6dF9TMEhoWXpJcFU0SEY0dnJkYTY1ZkYyMGF2NkNlYWx5dmJxUml3QVlkaEtjWlpPeW44bVp0cHo3OVJ2bFhOZDBZYUFYWVZ5TjNuYml1cUlHaHM0YjZ6WWtKcXJBdTR0ZGdqcmkxTi12a3dCczRKSkJxb3pWRWNqaENsUUlKVUkyWXNN?oc=5",
       "summary": "",
@@ -22504,16 +22820,6 @@
       "lang": "ar"
     },
     {
-      "title": "Seth Trimble, Skyy Clark, Mark Mitchell ruled ineligible: What it means for Louisville, LSU and Missouri",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQTTVJWHBQQVN5MXVaOGRETzRoNTUzNHZOemg4eDNXM1liMUw5Y0xrTGdDSHNwQVJpd3V4RVlqdVdTSktBM25KeE1FNUx0Um9QM0NiOVZOcG5Ib3Mxb0R6ZHNaSHJ1WWFGdjRyNkFxZWN1VVdPY2F4SHMwNFFWc2htZ2kzYmM3OUJxUVh4WVlqNC1BQ0xpVUQ1bjZPMW10T2dNMWhKazJBMm5nbDFVbjVWaUFpSkhvZWdsenBWQkJMekx3cWxQdWVIcC1NVVY5N2hUVjd4UjBtdw?oc=5",
-      "summary": "",
-      "published_at": "2026-12-15T21:59:00Z",
-      "source": "CBS Sports",
-      "city_id": "national",
-      "topic": "sports",
-      "lang": "en"
-    },
-    {
       "title": "Alaa-Eddine Squalli nommé directeur délégué chez RISMA",
       "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPaE10djg0UjcxeElheWIxazdsLUVJbFFTVENBdXJZdll3ZUpDVkJxUFF0OERHUG5QNDcxQXJHM2FhWkdfV1lla3FLLW9PMThTZ25XYThmd1g4RlpLQVJ2bUo1NHJ2QzVyVWtpcURUSUhCbmhsa0dxbGp6TWFHMC00R0dyQjdNZ2V1V245cnJhMExzNHdsS0t0OUZvNExGbFhuOGgxcW1BOURPWkV1Z1NXU0dyWDdsdzBSajVyWVlRaThSSmdfYkFyTXkxZTc5djNZRU53V3ZwUXJWTmxF?oc=5",
       "summary": "",
@@ -22522,16 +22828,6 @@
       "city_id": "casablanca",
       "topic": "general",
       "lang": "fr"
-    },
-    {
-      "title": "Russia and Ukraine exchange more than 3,400 prisoners of war",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSzlzOVdrcmcyMExzNllpLWludlpvUXh5MUo3Szlkby1ncExFNmhaQUQ3VElpMFpqYk1ZY01GbnplVEVtSWJnY3QyUEhtSkhCZ3VDNjZ1ak01YW1lODMyVHFyZW1pYVhvdlJWYnpZdDkzM24zMkVYLVdpbFdiVHRRMjRUblJobEhwV1JYNW8zaw?oc=5",
-      "summary": "",
-      "published_at": "2026-12-15T21:58:07Z",
-      "source": "DW.com",
-      "city_id": "national",
-      "topic": "general",
-      "lang": "en"
     },
     {
       "title": "La province d'El Jadida fin prête pour le test du système national d'alerte \"MA-INDAR\"",
@@ -22552,26 +22848,6 @@
       "city_id": "tangier",
       "topic": "general",
       "lang": "ar"
-    },
-    {
-      "title": "Le Barça bat Saragosse 3-0 et file en huitièmes de Coupe",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPT01TRnFqb0tSNFNUMWxZVkV4bWl1UDRkNUMyamd0c3l5LXVJYkh1LV9zU1ltQWZOQTg2OUYwUFU3azFYR09VZlV1ZkhWODN5aWRvaDNOcEloUXM3Y0NhVGtJWl9BUnhJSk42ckpaZFJ1QzE4Rnk5akVkaDNEd1FuamRBWlZoX3ZHaU5BbkZmUmJrdzZ0Y0RfOVJJRC1aTlpUbGZEYzl0clo?oc=5",
-      "summary": "",
-      "published_at": "2026-12-15T21:55:31Z",
-      "source": "Tu Futbolero",
-      "city_id": "national",
-      "topic": "sports",
-      "lang": "fr"
-    },
-    {
-      "title": "Government agencies face onslaught of cyberattacks fueled by \"dirt cheap\" AI",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQM0N2YS1YbzNYWDRFT04xNjUxNG5GNEEwaEhrR2xzYjZfZy1sSk9NQzJoREFhckQ4UjdUdUc5LXFKZV9nUDllQVljSUoyWHZ3SUs0NklQdHItVFlJd01tNVM1a3psWGN3dGUzRnFqZE4zanRwcU40Z09pZEVKSVB4UGV2VjY0aFdYSnAyN1JSYw?oc=5",
-      "summary": "",
-      "published_at": "2026-12-15T21:55:07Z",
-      "source": "CBS News",
-      "city_id": "national",
-      "topic": "economy",
-      "lang": "en"
     },
     {
       "title": "ورزازات.. تنسيق أمني بين الشرطة والديستي يُسقط أربعة مشتبه فيهم في ترويج مخدرات",
@@ -22624,16 +22900,6 @@
       "lang": "ar"
     },
     {
-      "title": "‘Galileo’ Musical Closing on Broadway One Month After Opening",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNaFJDcU9iVUg1TTBmRXk3dDF4Y1NJR3hEbDNfSk5LQVlkVFpUcDdfTGpVUHJOM0FOaUZUTl85RFVZcEpoUmZiOGY1YzgxWUR4d2hpOWpzNVY5N2VuSmZ6T25fd1NxajMyUzhsTmJDR0tENWprWk9NSnZhMDliT0ZQWjFSMGR3NXJySi1XOWxiaERkUldvTHk1ZmwyTk00bUtBbXB3TW5ldVZWQWdZcWQ0Z29rUURROWVqd2dr?oc=5",
-      "summary": "",
-      "published_at": "2026-12-15T21:50:48Z",
-      "source": "The Hollywood Reporter",
-      "city_id": "national",
-      "topic": "culture",
-      "lang": "en"
-    },
-    {
       "title": "Dakhla : Réunion du Comité de suivi du développement de data centers",
       "link": "https://www.lavieeco.com/au-royaume/dakhla-reunion-du-comite-de-suivi-du-developpement-de-data-centers/",
       "summary": "Dakhla abrite le développement d'un campus de Data Centers verts d'une capacité cible de 500 MW, un projet au service de la souveraineté numérique du Royaume et du développement de la région Dakhla-Oued Eddahab. L’article Dakhla : Réunion du Comité de suivi du développement de data centers est apparu en premier sur La Vie éco .",
@@ -22643,17 +22909,6 @@
       "topic": "technology",
       "lang": "fr",
       "image": "https://www.lavieeco.com/wp-content/uploads/2026/04/WhatsApp-Image-2026-04-15-at-19.12.34-1024x576.jpeg"
-    },
-    {
-      "title": "FIFA approves 40 Moroccan refereeing appointments for 2027",
-      "link": "https://en.hespress.com/151244-fifa-approves-40-moroccan-refereeing-appointments-for-2027.html",
-      "summary": "Morocco’s National Technical Directorate for Refereeing announced Tuesday the list of FIFA accredited Moroccan match officials for 2027, comprising 40 appointments across five categories. The list includes 11 on-field referees, 11 assistant referees, seven video assistant referees (VAR), five beach soccer referees and six futsal referees. Jalal Jayed, Hamza El Fareq and Mustapha Kechaf feature…",
-      "published_at": "2026-12-15T21:50:08Z",
-      "source": "Hespress EN",
-      "city_id": "national",
-      "topic": "sports",
-      "lang": "en",
-      "image": "https://e2.hespress.com/wp-content/uploads/2026/12/arbitres.webp"
     },
     {
       "title": "بشعار الفوز الأول.. المغرب الفاسي يواصل تحضيراته بمكناس لاستقبال حوريا كوناكري في دوري الأبطال",
@@ -22687,16 +22942,6 @@
       "image": "https://e2.hespress.com/wp-content/uploads/2026/12/Jouahri-2.webp"
     },
     {
-      "title": "نبوءة آينشتاين تتحقق.. ثقبان أسودان يختبئان خلف الغبار منذ 12 مليار سنة",
-      "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxQVC1abnVKdHZNY0ZyeFpFeDdfc0U2N2U5Ujk4WG8xY3ROR21paHRsbjl0S3MtdXRxSXFKbXMwWFZBVXhEOUdOWFZmbHkzYXdmcEFDU1JkNWtEa2tjVlBhSEE1dkdta3JxVEdaekxyNVBLMWRwbzVNT2hfVElMcDVNamtnSGZtUGEza1ZkX2ZuQjdXMzVGNHUzam52Ym5nV3piUFN6aUlLV1VNcldlSlZlOGNTTWN2eXgzSC1DSTlRQkpDTjRUTlYxVUgybEx2aDYzUWxYdTdIMW5rRGdUWEVER01TRjVjbDFsNTlXdzlJMHpLVXVyTWV6SFZqaWtuRUhmNlFSYUVmQTNETnQxQnJOaEU0U09IVFNCcG1RenhKaDYzQy1YRDlFU3FkLXF5OEEzb0NYMzNIQW9rQmNhNGV1dWcwV2sxUQ?oc=5",
-      "summary": "",
-      "published_at": "2026-12-15T21:48:42Z",
-      "source": "الجزيرة نت",
-      "city_id": "national",
-      "topic": "technology",
-      "lang": "ar"
-    },
-    {
       "title": "المديرية الجهوية للثقافة بمراكش آسفي الأرشيف",
       "link": "https://news.google.com/rss/articles/CBMiygJBVV95cUxPak5KcW1VMnNuUVZiU2dubl9nSTQ3N2d5QUtsazlRNkZMaThuX19JNzlLdkhDazBxZ3BEV25IWXM1S2dlTGlWeEFLU01ta1RtaHZVVnZXMlB3TXk2QXdxbmlHVmt1c0J2TVF5dGs3a1BSYlBYa0cwcXdlR2NESFQyNk1oNF9BWlRvdndIZTJ2a1VWTVFFTEFZM0pzX1ZBeXVsbXBsUHpzVWZhMDBqU1R2dXhfUllseGs3cHVCZE85OU1nOUNiX0NVQkU2MTRKZm5qRkZrekNhVjNDOEJJY0lsY3Z2Vko2d3AtenFtQWJERkRzMzFCajhfbjdEa1hxREppQ1dYbGg0TjZLd2lyd3ZPMWZRUUhUU1hQeS1XYmtxTTRHdTFjNW00dUt0ejJ6N0J3U2ZkSDROcE9ORTdxdl9zRUZXZnN1TThrZnc?oc=5",
       "summary": "",
@@ -22715,16 +22960,6 @@
       "city_id": "al-hoceima",
       "topic": "general",
       "lang": "fr"
-    },
-    {
-      "title": "Kawakami: Warriors/Anthony Davis trade market FAQs and answers",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBGM2M2V2RSdWRBcVpTVWg3WXp1SWVVRnV2MFk3cFpWSUd5M2R3TWFMNU9RTFU1eEJXWWFzZGU3NXJyZUVNNF9DQkxkS09fMDJKdjBCdGxWUnJJWnczaGw0SEd4NDdGQ1hrSWFxSi1Oc0R5TmZqNlE?oc=5",
-      "summary": "",
-      "published_at": "2026-12-15T21:47:14Z",
-      "source": "The San Francisco Standard",
-      "city_id": "national",
-      "topic": "sports",
-      "lang": "en"
     },
     {
       "title": "L’Université Internationale de Rabat et l'IEF-Maroc scellent un partenariat pour promouvoir la gouvernance des entreprises familiales",
@@ -22757,16 +22992,6 @@
       "lang": "fr"
     },
     {
-      "title": "Election présidentielle à la FIFA - L'Amérique centrale va aussi soutenir Gianni Infantino pour sa réélection",
-      "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQdlo3WHZhelN4QUtvZ0NPcFlnZTZOczhXdy1YN0gxVmEyN09OcUxFeERBeVZfcnI5WHA3andFTld2S0J6Sm02SC15VFpqd1VBLXIyQ1BYem5ZcW5BYmJOT0FWMFBoRWFFd0hiYkx5d2thaXZSQ3gtbFZzLVR6XzE4ZFJnY3Q5YmxYUHZRMEhmUEtQQmhNcHVVc25acDlEU2ktMTFSeVhobE9GeHNudmNvSk9rQV9qVXphUlo1YWR1Q0s3aERQZDZ6TnhMdW93UVk5SFU5ZW82T3VIRTNDRjNNVFJkcGQxQ1FSaHZyajgyQlVOTU5CQmNUdTNkUmphUExXa2VKN09sdWxacnA3NHFBYVlMVDQ0Zw?oc=5",
-      "summary": "",
-      "published_at": "2026-12-15T21:45:00Z",
-      "source": "La Libre.be",
-      "city_id": "national",
-      "topic": "politics",
-      "lang": "fr"
-    },
-    {
       "title": "“البسيج” يوقف متطرفين في تدخلات متزامنة ضواحي مراكش ?...",
       "link": "https://news.google.com/rss/articles/CBMinARBVV95cUxQMlNtOXA5bTZ2TEZ6ajRYMUEyNHBTM2JmbHMwX0lnRXFBZG5NRHptN2h3QjBsUTdsVmd3ejJ6MEZGd1BlY0ZFbmdfbEk3R3h4TTdDUUZhOXViRjJTSzAzTVlMUF9HS3Fmby1FejloRjZZZ05LNDc2S2Z2alNkQ0gycWFNckxuWlRvcUFfam5MR0tRc3FNSFQ4Wi0tRk1OZUJ6bjA0MmRiQlNSZl9XZHYwQWR3QUNMMFZFMTN2aFdNN0NqZmk0RW56SzNMZHI0RERsS2tvdzdObnVzY2lFZy1RczdfeVhtNzU5dlZ6dzNHQkVZVnAwYmIyOHJ6Qk1NalJEYnhhVlpZSVE5VjNPUnJScGxGY3MzaDM1NXZLd1dzZWpfUHZxWm0wcDZKWEtGeTlqNm50NmZUYlJ4Zl96TUhJd0ZFU0w5RE1Ya1ZxbUNhc0tLSVFQRFhEY1lndm1YNEx2TEFCejB2TlVkai1ENzJoZ0hyU2lKQ3JlVExSeTZ3MGN4Z2tSX0VKcWNvTWdTSF81dDJYdHFxcnJ0NEpNTks2WjNaTkhDSE1kTWZfRnFWV2NGeTB6dHZpNFNYa3loVDQ2bjZXbWNURlFyUUhpWkh3REtmb0JBVmdqYjZ4SnZJREcyNmJ4dzY3cFJaZ1UxdzB2RGNnb1lDVklpbmtES1htUVlJT2pSQ0dzaURQVGV4dHdoRDFxbEtoZnRVRm_SAaIEQVVfeXFMUG1ZbjI0N0d1cFV0aW5Jb0ZsYnE5RzFIeEFQUDg2WFA1UjhxVklsbE1SSmxVaFJuM2Z2eE5DU0VqUzNzSU5lWmVFZU9pWkl0UFZnaDJLeTN5czhlNXhNcGVXVkdtNF92bTJzeXh2YWtKQmxPQXdXRHVMeDhwY0Z4b1FyWTBlbGdOYUwzVzM2di1SOWYxY0RQYzlpRWoxaDdzS2VQTmFOYllMR0RxRWRaNW9VbV8yWktjNEc2ck0ySzdsVVhDb1VDTmx2Y2Z6TW5MOWxsbFo2S3dpODh5Nm80MzJLR21vXzV2bHlFTFhYNGo4cnRRU3F2Q0E2OGlMc1RKdFB2cTJEc3RfWjQydnRudGpJVm9ia1BvX2RndlpUUTgwT1dXU0QtS0NtS0hTcGxkNEd2aFJyaVFyd1g0WnFSNlViVnUxM3o4SFZ1aENVNUI1RnAwd1pDVEREdklyM3RmUU5HTlN3Sjgtek9oU3d2dU9TcTQxMk54NEF6STBLXzNGUFp4TEh4TW90eVV0NHgwbTNNazVzUkVUd2FabTB2a1FPSE1ySjRYYmFNei1CLXdnc0loYmFxQnNkYW9rTWpXOFN6VWFYOS12czdSdEhZc2RLS0ZldEtoWnNiVUtwUUF0UXp5V0xyVmVMdTRuWi0wbUxSNm9lTXZRSHhncnBtY0RsVVd5TUJjV2EzQzdacFJKOVlibUxBQnEzX2NiSjBrLUNn?oc=5",
       "summary": "",
@@ -22787,36 +23012,6 @@
       "lang": "ar"
     },
     {
-      "title": "جدول مباريات برشلونة في كأس ملك إسبانيا 2026-2027.. والقنوات الناقلة",
-      "link": "https://news.google.com/rss/articles/CBMiqARBVV95cUxNbGlGX290c0NuNGlfTzhrTDF0dU9GRWJuN0NiWkowd0xXUjluc1lwSVY2dDlRNGprSzNGN09BQXgwcUJOVlE0bDljNHVRWDAwZVd6c29zbWR2OGZ0MllKVG9EZEFiQnFfOExLMkxwa1NHQWNnUE83ckhpMFllalhVQWJkVk1jY05ROXVGQ3o1aXhDNVFXU21mVHU5bnRqaW1oR3o1WWNkRThDTGhLWkV2VHJLM190REphZDdWb1pGV0c5OWRpc1BxZDdFOG1FR2hBZWs5LVp2UV9YVFpNOHZxSXNTNzVwYlpHVlc3Q0J0R2xLRjgzanJBSjNPazJpUWh5ZzJkako5MGtRNkNhVW85aGc2NmdyeVpHc3JjX3RHR1BfQWtFNnlhTnlZbmFWWklKRHpLZkI4a3NiSGdnbC1ZV0dUeWZlZjRCLTdXOEhYNzR3WF96b0NBU0Rmb284dElqVDFfVE9LVmgzQnAwNE9nYmkyZEFjQW1iTHVldDg1R3RrdXlnbS04VlZuQTFFVkpZdWVtM1NtdWpQa1ZXX2xDSkhCQUlVVHlzdHllbkJpaTNrSEtaeWE4dXhJNzRMSlFWM3Jiekw4TV82ajFoUGI2Y3NCZWVHeTNPMlZmbE12VHpNM3FCazc5bFh4dkRJcjEtSVlBa3RiN2RjOVIxM3B1aUJadnVNa1l6WVg5c09VU2xhdUdTdndubTVOUXMzYVhNZ2NtRUlScFQ?oc=5",
-      "summary": "",
-      "published_at": "2026-12-15T21:44:11Z",
-      "source": "Goal.com",
-      "city_id": "national",
-      "topic": "sports",
-      "lang": "ar"
-    },
-    {
-      "title": "Afrique-G20 : Le continent représentera 40% de la main-d’œuvre mondiale d’ici 20 ans",
-      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPNjZZSk4zNEwzOU9IQ0hFUTFnbFlabGdJTmxrR21Qd1Rqam1uWDJTREhWWnJPdHY5cHhHZXNDRm1ucjhFUVRXaHY3R3JkVlVMNXU5bHpxd2VFNlVObzlEOF9Lam92eE04Q3pXZV9mUHIxUVdmM29NVTFCbnVBWVd1YS05THpRT0NNUlJ0dUE5b3dYQzhObGFmLXRLNkdTNnFlQWRCRE9CY0FteDhENWRPZmQ2OEhwVnVrZjNTSGI1T2NGUUp2MTV2bTRDcHRHdDkwQ2JsQ0tFc0xQcjNXUTlTZDJ0cWFIQkZ1U3FFdkRrZ0Z0MS1RZElMYmpNUnhTZkE?oc=5",
-      "summary": "",
-      "published_at": "2026-12-15T21:42:22Z",
-      "source": "L'Opinion",
-      "city_id": "national",
-      "topic": "general",
-      "lang": "fr"
-    },
-    {
-      "title": "‘Avengers’ alums support Robert Downey Jr. at Hollywood Walk of Fame ceremony",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUk9adkhsYjY2WHg0QnBrc0IzUi00c1dISzNhV1F3ZkxRRk5XQm01WExrN1BKYjhYaEJvXzlUWFZVS28wQ19QTmNRMXNXNnp3ZktZWldkaW1OTm55UVBoYWZOeGY3MDNUb29Id1hoWml4WkFIUzZlcmJUQTJxWE9fZEVMWUZ5WkppTXphQkdIUTlSN3FpczRsMmlzc3BKc2QtWUVobjZBY1Jkd0xZMFhkZnp0bXRRYW1RU0VFSnhR?oc=5",
-      "summary": "",
-      "published_at": "2026-12-15T21:42:00Z",
-      "source": "Page Six",
-      "city_id": "national",
-      "topic": "culture",
-      "lang": "en"
-    },
-    {
       "title": "Transavia réduit jusqu'à 35 % le prix de 100 000 sièges pour les prochains voyages",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5YeU12S2t2dUwwUDNtR3AyQTA1MjU4WWhHZVJqcVB2QlE1bkFQNzVGQmVJZzdvT1hDc3h3b3hhb0VobU1zaGlrV1NPWlEyRzNCU3hUSXVxMGg5bmx6anZxV0FRWmlhakJWUDJidA?oc=5",
       "summary": "",
@@ -22834,26 +23029,6 @@
       "source": "| MapNews",
       "city_id": "fes",
       "topic": "general",
-      "lang": "ar"
-    },
-    {
-      "title": "What happens in your bathroom doesn’t stay there, new virus study reveals",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQN1FKMG54NGtmTVRpeVBQOUFWZ0Y1VXRTRnVFY1N3NVdKVnpaczc1a3FFc1RiLXJLbG5SMkRFNGlLekM4d2pQeWxzOFE3OWxHTV9FSjhiZlR6bmpER2o5bGRPeUtVM2pwbHJEMlVKcnU1bVVyZ1pFLXJBcVAxZUhVWW5ST1A2QUpveG5ub09TMk5HVkdvY1FPNk930gGfAUFVX3lxTE56RE1GdXBHMHIwSnJfaGhIUHBUWElGbUxxdkg0b1VJRDdRRGc4TVd5TElJUXQzLVZhRS1iUk5OMkdjXzFCOTZ4cXZPVlBNNEV0RnVPWTNDQlJBU3pHWGJLRENWTzhTNW9UcE1nLVRyaEJZbzNKOFVGQUVfRW5UUWhOcDF5WmlUR1lqY0VrZ3diUUVjYmJ3NEVQTkFYd3NhQQ?oc=5",
-      "summary": "",
-      "published_at": "2026-12-15T21:40:30Z",
-      "source": "Fox News",
-      "city_id": "national",
-      "topic": "society",
-      "lang": "en"
-    },
-    {
-      "title": "د. محمود جلال يكتب: عقول تسبق الإمكانات.. قراءة في موقع مصر بمؤشر الابتكار العالمي 2026",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5DWktqYU4yUkxoSks5UFBzWURNTmZlZHE5N0NCV0VwcDB4dGlYY0xrejBkZlk0X2FJVl9BdV9PZllUWEd2SmZN?oc=5",
-      "summary": "",
-      "published_at": "2026-12-15T21:40:00Z",
-      "source": "صدى البلد",
-      "city_id": "national",
-      "topic": "technology",
       "lang": "ar"
     },
     {
@@ -27633,17 +27808,6 @@
       "lang": "ar"
     },
     {
-      "title": "Inwi Battle of Morocco 2026 : la 3ème édition s’achève en apothéose à Rabat",
-      "link": "https://www.lavieeco.com/comese/inwi-battle-of-morocco-2026-la-3eme-edition-sacheve-en-apotheose-a-rabat/",
-      "summary": "Devant plus de 3000 spectateurs réunis au Palais des Sports de Rabat, la finale de « inwi Battle of Morocco 2026 » a conclu en apothéose une saison marquée par un fort engouement. L’article Inwi Battle of Morocco 2026 : la 3ème édition s’achève en apothéose à Rabat est apparu en premier sur La Vie éco .",
-      "published_at": "2026-12-15T12:49:05Z",
-      "source": "La Vie éco",
-      "city_id": "rabat",
-      "topic": "general",
-      "lang": "fr",
-      "image": "https://www.lavieeco.com/wp-content/uploads/2026/12/untitled-6059-1024x731.jpg"
-    },
-    {
       "title": "تجار وجدة يشتكون الركود",
       "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1wUGtYdUpMZndyY3hMRklUQ0xrZGNDTGpqd3hVQVJnN0lsV0loR1I4TEFrZUwwV09kX2l1QThmTlNGVjFlSmR6ZWlucTk5QQ?oc=5",
       "summary": "",
@@ -27702,16 +27866,6 @@
       "city_id": "casablanca",
       "topic": "general",
       "lang": "fr"
-    },
-    {
-      "title": "صحيفة: صندوق النقد يعتزم الموافقة على تمويل لأوكرانيا بقيمة 1.6 مليار دولار",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Fb0hNSm9hYzlNQ0pIVmIzMXRVTG5PWGwwTlYyOXFna1ZURkRCQlZIM0x2dDQ1a2JYS2I3SWRrVVFSSEdLT2VHSHNHOUFwb0hXaER3R2Rld0pTVUdCaF9oYldtcW5IZUw5OE9sUll0TGhlRGRYalFBekJwV2ZPNUE?oc=5",
-      "summary": "",
-      "published_at": "2026-12-15T12:43:44Z",
-      "source": "Reuters",
-      "city_id": "rabat",
-      "topic": "general",
-      "lang": "ar"
     },
     {
       "title": "الأمن يوقف عشرينياً ببولنوار إقليم خريبكة للاشتباه في موالاته لتنظيم متطرف",
@@ -27791,16 +27945,6 @@
       "source": "طنجة بوست",
       "city_id": "tangier",
       "topic": "general",
-      "lang": "ar"
-    },
-    {
-      "title": "رئيس الوزراء يشهد مراسم الإعلان عن الشعار والتميمة الرسميين لدورة الألعاب الأفريقية الرابعة عشرة بالقاهرة\" 2027\" شهد الدكتور مصطفى مدبولي، رئيس مجلس الوزراء، رئيس اللجنة العليا المنظمة لدورة الألعاب الأفريقية، اليوم بالعاصمة الجديدة، مراسم الإعلان عن الشعار والتميمة الرسميين لدورة الألعاب الأفريقية الرابعة عشرة بالقاهرة (مصر 2027)، وذلك بحضور عددٍ من السادة الوزراء والمحافظين، ورئيسي لجنتي الشباب والرياضة بمجلسي النواب والشيوخ، ورئيس الهيئة الوطنية للإعلام. وشهدت الفعاليات حضور منظمي وممثلي الاتحاد الأفريقي ومجلسه الرياضي، واتحاد اللجان الأولمبية الوطنية الأفريقية، ورؤساء اللجان الأولمبية الوطنية والاتحادات الرياضية الأفريقية، كما شهد مراسم إطلاق الشعار والتميمة سفير دولة نيجيريا وعدد من ممثلي البعثات الدبلوماسية للدول الأفريقية، بالإضافة إلى ممثلي عدد من الجهات المعنية بتنظيم البطولة. وكان في استقبال رئيس مجلس الوزراء لدى وصوله السيد/ جوهر نبيل، وزير الشباب والرياضة. ومن المقرر أن تقام دورة الألعاب الأفريقية الرابعة عشرة \"مصر 2027\"، خلال الفترة من 20 أغسطس حتى 3 سبتمبر 2027، ف",
-      "link": "https://news.google.com/rss/articles/CBMiqgVBVV95cUxPTjJuVHZWV3RTUGVzMU95cGtaelprZkxlb3pmQjNpX3g5MDdzbzR4UjFVWmJ3eHZGNVI1WjdmbjVULVdrQjhjZ1NVZlRDOGxFNmhOX1NkUzVfRm96OU5KSlFFTlZ4MjhCNkZEZkpITXJpOVRBNklRdUtYXzJxMmZ0NFdjcXBIX1FCbzNRQ3dpM3UtbWxnRWpXcFNoMWJ2aDlSQmJ2Y2FpY2hPeU43U3RxdUNsUTNhSFFjRWQzYlJRU3JDem9rcHVwNDVFaGxCYlBua0hsTEtldWlaVDRvWFFjLUYzX1pQeXRBanhmOTFYUzdjenVDU3lLbV8yS0hDOFg2RXdqWXdjNXRwOUFtOFpZRzRBZGtmaTAxWmVTNVNkZkpZanJndzEydkZxUm9UdnQwUG1QRjBGQXdtOGlmQ3c3amxmbERxV1ZkZ19ERG13aWJmc0R5elRGRExDdV9fck82dnRqMDFVb1N4Q0JuQ2t4bFJycmp0bGd1SzNUS3pEXzh4RzdzSVozVjN3c1F2RUNrMDJpNzFSTUdOMGoyMUVPV1MyRUlBRnBYXzVuT25hWTE0NWswblphd2sxWDgyNlBBRnVURnZnX0RwMm1wdC1Bb2E3blJjMjN5dEQwNl9DcW5JQXYxS3ZLWXBiM2JuNnFHbkNTZUdCNEZxTktIREdtYjBWV0lvaEFTTUxUbDJkYXV4dHduX01sSlNtQ3p2aFlCQU5ldDM4VGRVblF6V1I1LTI3N0RiNExTTzQ0b0xWb3RXNVdZZ2ZrcFVqQl82TGRObHp1R1lJYTFPSDZvT3VzTkhwdHpLaXQwa0JvNGhUQ3pKeEM4NklUUWllSVk1d29mc290aXlvaGhmeTNkd2k5N0hKeHIwd09zd0htcWJ0Yy16N2ZicWpRMWVR?oc=5",
-      "summary": "",
-      "published_at": "2026-12-15T12:36:02Z",
-      "source": "Facebook",
-      "city_id": "rabat",
-      "topic": "sports",
       "lang": "ar"
     },
     {
@@ -28818,16 +28962,6 @@
       "lang": "fr"
     },
     {
-      "title": "Bourse de Casablanca : LabelVie Groupe change de dimension et vise 47 MMDH de chiffre d’affaires",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNVjROZHNhRkloSlNhaExoeWdvN2dWejZyWGZNM1owbjVlYkJXTXhqd3lpOGVhM2JzLXZTY012UlRybHQyWVBaOEFteDItUUxsa0lqR1BoN0lxd0NPQ3djRTUzSy05enR1X2FrNzBDak1NVElpRVdPbmlXNlg5UmtrMzFIQ0J2S2RGSGNRZnFGV2lObnVRaGFIVkU0Y1FIR1RzWURqSEh2WWg1X2FMZUlXNzY1cWotN0hUblNFa1hQZGhaUFB6?oc=5",
-      "summary": "",
-      "published_at": "2026-12-15T11:02:00Z",
-      "source": "Finances News Hebdo",
-      "city_id": "casablanca",
-      "topic": "economy",
-      "lang": "fr"
-    },
-    {
       "title": "المهرجان الدولي للفيلم بمراكش.. الإعلان عن المتوجين بجوائز الدورة التاسعة لورشات الأطلس | Page 1416 | MAP",
       "link": "https://news.google.com/rss/articles/CBMisgVBVV95cUxQeTA5N01nbThEY0p6Ri01UlFHMjNaQUJZSW1XamItWXQ0MTRPaEFCcGJSZy1BSnl4Smx1cFA2SDNnUWhjMUVqWTN5MEQ0SnFRZHd5bnc1ZjFITFp3aHhfbV9TaS1XMHF0eTlfX1hZQjkzLWNZQVV2NVZSVkJhWmxrOFBPNm1CVHBGUGVQUGdTbW0zNjNaM3RUb3ZkT2xVNzhsbFZ0LXEybDRieGhfdTZyXy1wZnQxbVF3OEc2WHBUcmZkT3NBYU5NM3kwUXpPWDlKYkozUm9HVjdKbkxXeXpzbFJ1VDlmS1JxY29FNTlKY2VLTXU0Wm1iZS1tc05FcjhjZExhM01wNzdTMmo4YkVZM1Y0alVBUFdKZExtblBPbXR4MDZrMjVaVlFhMXg5X29LRDVEd2ZRekR3eWdONVVVc0FwaVA3LUNTdEd1dXdyWFhlc21BQnBrZUNsZWYtYXRaTUh4WXM2R1Q3RGZZN0dmNEx5dHRjaW5LaUFLU29Ic2luUGFpQ1RzX0FWZjB1ZWpwQldvQzV6VmF5bVlRMm5yNFFjNFVDQkZ2N3N1Y1FLVlhsNlA5RE4tbVQ4QnljVlNCMkZqOFNzYUluRldZZXdqSGRGZE9MUGJlWkRsUVNXSXBLRHI5djBEbVlYTlktMXlhcHo3NmxsVHoxZF9LdWpIZFBYdUpLcXBUYnhRR1JsNWxrUndIWVVUMUVZWmtYUmZlLXBUcFlrQ1Nhcld2T2pnWHNKaHgyYlRxakExelBMR2xDZk44SkpEZERSQ3BwVnk2d05lZDFvQ2VLMHY2NDdieG9jNEFFd084R29KaHJQaS1jNDZCdEJqU3pMNUNHdGh5c3NQQ2d4ZW1TZ05qVkh2X0lwOUhrNlI0M2VjWlRHcnJ4YkJxbHpQekxGcFh0ZzFINWc?oc=5",
       "summary": "",
@@ -28859,16 +28993,6 @@
       "image": "https://i1.hespress.com/wp-content/uploads/2024/05/tanger-med-port-copie-2.jpg"
     },
     {
-      "title": "مراجعة تقسيم مقاطعات الدار البيضاء.. لفتيت يوضح",
-      "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1qNkZsQ3BaSDdjQUtWRl9IcFl0MkhwVDNOU29TeUVoa2x1dXJuX3A0cXJiUk03NU5tSHZPR1BjczZtd9IBSkFVX3lxTE5NZDhkU0tTRzNaQzJBRXZyOTJVYXc4bkVzald0VTBsQ3pOU0JIT096SHR6UmctdlZOcS1tZndMTHpsZW5PX0tnTk5B?oc=5",
-      "summary": "",
-      "published_at": "2026-12-15T11:00:23Z",
-      "source": "MCG24",
-      "city_id": "casablanca",
-      "topic": "general",
-      "lang": "ar"
-    },
-    {
       "title": "واحات السيليكون تنظم النسخة الثامنة من Waha Connect بأسيوط الجديدة لتعزيز فرص الاستثمار",
       "link": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxQWFZSaEhNRU9FeVpVLW5LSmVfVXAtWS05aF9zQnkxVC05RVVOOHdYeEZmQUM3SHR1ZXJ4dl9ZQlN4OWJOWHBudmlreWNGaTJ6eTBpVUt3QnZucHEwSDlwWHhpZUI3VGx0UUpBZXRXdlRIdV9aWUc2M3VLeXRpVnpXYnQ4UFJFdlpuNDJueGFtNXZxMUhYOTlyVEVJRUZQdXZOaWlOZ1BjeXlBV1ZjTmRCbkRkQXZNOWJpQ0FiQ1kwTm0yUjRZNThmT0pxVDI1Y3Rza1pEZHpUSENhWjNBLVAtYzFPX0tCd0RfeDgxQlBkWF9yelp3RW1qd1FNR09ldzE3cmtlQmYyM2l3UU5SN2FXdm9hN1g3ZWtoRkNDM1d4RlE2Y2tjdUhQRmhtdXlRYmZzWHRxQkkySEtzNVUyQ3NRSTV4OVhjZ0lJaVNROWVMVi0ydWM4a0hfMUJpWQ?oc=5",
       "summary": "",
@@ -28897,16 +29021,6 @@
       "city_id": "laayoune",
       "topic": "general",
       "lang": "ar"
-    },
-    {
-      "title": "Qui est Yasmine Aboudrar, nouvelle DG de Casablanca Finance City ?",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRlJzdVMzVHFUTnM5Qk15OHJ1VzV3ZHo3ZnR0alJLMjhvZFF1TnVrZmZ2QUZIalE4T2o2SVhXU2JONHRSNmEwMmVmUUIzRVVtM1NYUE5RTTYyLTJ3cXlNV1FqY21XRVF3ZjUzRFF4WUJMLUxxRVFBYUxKODN1UXRTRXBzc1hUcnBuNGZ0MmtrZmszZzBJaW1lOE5WVnJrbVM2OFlkcTJPTVdMRHNM?oc=5",
-      "summary": "",
-      "published_at": "2026-12-15T10:54:11Z",
-      "source": "Telquel.ma",
-      "city_id": "casablanca",
-      "topic": "economy",
-      "lang": "fr"
     },
     {
       "title": "Morocco’s education ministry reminds schools of rules on filming pupils",
@@ -28988,16 +29102,6 @@
       "city_id": "oujda",
       "topic": "general",
       "lang": "fr"
-    },
-    {
-      "title": "الدار البيضاء.. «نارسا» تحذر مؤسسات تعليم السياقة من نشر إحصائيات مغلوطة حول نسب النجاح",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBxWHA5Z3AwSU0wZ2ZPbUdlaDd6TGluYjlJejdQR3ZwOGlfNmtpcmFMNDZrbkhsc1huQ0psM0ZTMUJ5eFRveUxFUDFkdE16bnJiTnRMbFVhUU5kdUItdmJWM2pnLWxobEluZm8w?oc=5",
-      "summary": "",
-      "published_at": "2026-12-15T10:46:58Z",
-      "source": "ANFASPRESS",
-      "city_id": "casablanca",
-      "topic": "society",
-      "lang": "ar"
     },
     {
       "title": "JNI 2026 : Mix électrique à 46 % renouvelable et soutien de 80 % aux TPME pour décarboner l'industrie (Panel)",
@@ -34225,27 +34329,6 @@
       "lang": "ar"
     },
     {
-      "title": "ALH Hospitality renforce sa présence à Marrakech",
-      "link": "https://www.lesiteinfo.com/economie/688959-alh-hospitality-renforce-sa-presence-a-marrakech.html",
-      "summary": "ALH Hospitality, filiale hôtelière du groupe ALH Holding, poursuit son développement à Marrakech avec l’acquisition de l’hôtel Be Live Experience Marrakech Palmeraie, un resort 4 étoiles All Inclusive de 167 clés et de 164 collaborateurs. L’article ALH Hospitality renforce sa présence à Marrakech est apparu en premier sur LeSiteinfo.com .",
-      "published_at": "2026-12-14T16:42:52Z",
-      "source": "Le Site Info",
-      "city_id": "marrakech",
-      "topic": "general",
-      "lang": "fr",
-      "image": "https://www.lesiteinfo.com/wp-content/uploads/2026/12/alh-660x330.jpg"
-    },
-    {
-      "title": "مراكش.. الأمن يوقف أربعينياً على خلفية واقعة سب وتحرش بسائحة أجنبية بالمدينة العتيقة",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBVRmJtMVdYNTVvNXdBUjljY2JBS1p0REhzQzExbDBnZGRYbkZrai1pbVN2WTJfMncwX1o0QW84czhvSDNsS1FFTVJqQQ?oc=5",
-      "summary": "",
-      "published_at": "2026-12-14T16:42:51Z",
-      "source": "جامع الفنا بريس",
-      "city_id": "marrakech",
-      "topic": "justice",
-      "lang": "ar"
-    },
-    {
       "title": "توغل قوات إسرائيلية بـ5 آليات عسكرية في قرية الأصبح بريف القنيطرة",
       "link": "https://news.google.com/rss/articles/CBMixwJBVV95cUxOdmVjTjB0VjREa1QtSElaS054ejlfc2huemM5cW1mMW9GXzlDcmdOSXZvd3BVdXpnMlg5WUZKZVdOaVQyWGVxbEIya1Z2UXdWNlRZWXBtRldBNDFabGd6SlUyVmJHM19iN1ROVms0bWxxaWViTjAyTlM1WTE2MGN3YkZKbmVvSzRTazdxUEFuaUJ1MUdtQTVDXzJYLWt6d0U1NlFXNUJrMlpLYnotWS1KMlVQb3ZKTGdWMmQ4anJ2UlRyOWNaWTZITGU3UWUtQ0lOX0htSlBaeW1KNjdaeV9tOHhjcXo2TWNzY09QNkc0eVJTMzdlT1hRdlBITzlfWUhzbjlObHNhQXlRZU9WbTJWY2doUGtWdEF5SDZ6NlhWUHpCUEZBNnBKQ09yeTNxZ3ZOSmxhNDdaNlFCWFIydll4bGloQTJFWW8?oc=5",
       "summary": "",
@@ -34447,37 +34530,6 @@
       "city_id": "meknes",
       "topic": "general",
       "lang": "ar"
-    },
-    {
-      "title": "جولة لتفقد جاهزية المعدات وفرق الطوارئ بالعلمين الجديدة لمواجهة التقلبات الجوية",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1zb2RJLUpKMmN5c2hBcjZLQkZ5OUYya0xHR3luMFpnUThaaHBITFpQNTBFSVlXYjBXNXU3SGtFOFd1UW8xamc0aDR1X2JTQ3JnZ2tFNkpvRUZNRnY0djdF?oc=5",
-      "summary": "",
-      "published_at": "2026-12-14T16:02:00Z",
-      "source": "المصري اليوم",
-      "city_id": "el-jadida",
-      "topic": "general",
-      "lang": "ar"
-    },
-    {
-      "title": "مشروعات الصرف الجديدة تُنهى معاناة قرى الغربية",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1MNEpfNGQtWm9CUmVJSnp1MmVzYmdMTkR1ZkNmbUFKaEUyUVFzeGhveG9NNlNzdUdFaFNrSVpkeE42dFJRRkVYT2F6V2Y2WHVtRlktbGM4UnFrQnFtSlU4?oc=5",
-      "summary": "",
-      "published_at": "2026-12-14T16:01:00Z",
-      "source": "بوابة الأهرام",
-      "city_id": "el-jadida",
-      "topic": "general",
-      "lang": "ar"
-    },
-    {
-      "title": "أسعار الإسمنت على وقع زيادات مرتقبة .. ومصنعون ينفون \"مراجعة عامة\"",
-      "link": "https://www.hespress.com/%d8%a3%d8%b3%d8%b9%d8%a7%d8%b1-%d8%a7%d9%84%d8%a5%d8%b3%d9%85%d9%86%d8%aa-%d8%b9%d9%84%d9%89-%d9%88%d9%82%d8%b9-%d8%b2%d9%8a%d8%a7%d8%af%d8%a7%d8%aa-%d9%85%d8%b1%d8%aa%d9%82%d8%a8%d8%a9-%d9%88-1855568.html",
-      "summary": "تترقب سوق مواد البناء بالمغرب تطورات جديدة بشأن أسعار بيع الإسمنت، على خلفية تداول معطيات حول زيادات محتملة، ابتداء من بعد غد الأربعاء، بقيمة ثلاثة دراهم للكيس الواحد من وزن 50 كيلوغراما، أي ما يعادل 60 درهما للطن، في وقت لا تتضمن البرامج التجارية للشركات المنتجة لهذه المادة مراجعة عامة للأسعار خلال الفترة المذكورة، دون […] The post أسعار الإسمنت على وقع زيادات مرتقبة .. ومصنعون ينفون \"مراجعة…",
-      "published_at": "2026-12-14T16:00:34Z",
-      "source": "Hespress",
-      "city_id": "el-jadida",
-      "topic": "economy",
-      "lang": "ar",
-      "image": "https://i1.hespress.com/wp-content/uploads/2021/12/ciment.jpg"
     },
     {
       "title": "توغل إسرائيلي بـ15 آلية عسكرية في ريف القنيطرة ودرعا",
@@ -35673,16 +35725,6 @@
       "lang": "fr"
     },
     {
-      "title": "فاس تحتضن اليوم الوطني للصناعة في دورته الرابعة تحت شعار “خلق القيمة في صلب النهضة الصناعية”",
-      "link": "https://news.google.com/rss/articles/CBMiqAVBVV95cUxQRkxXakpKNlpHMDJvNi1XTV9QeUZTa3BCVVRhQTZHaFVmU01vT3otZWV2eENRQzljSllndEJmT1o2RzFuazNFaElNN09kenc3aFFzOU82QV9JcEJhZzhKWU9vRlhncFJMbkU5Y1JOLVN4Mk1WQ2tmU2F3SHhIZTdmSUJSUlgyNUNVbUFYV0pPd2dFeFRxY3BYTkpIWHhkZ2lfNlROVi1zLVF5ZkM3c1htQWJTQ0pzSnJkU1JYcENfWGZMZUdweWFwQUg4NXgwd1hDQVlGV2VveDBjbU5GcEhkUTNOR3o3V3hRSG9xeklnNzdPZThFU0Z6RHdVMTdSQ3c2Ui01TzRGVWk5QURGUHpKYk5ibFluQlJzX0tZQ3JLQ0ZyWUw2U1N2TGRMV3QxeGN0UHNmaElMdW93MkI4UmZNTHpVTUdIODhSaTdXajcySVczWVI0RExFMWIwR1ZNUmRrMXpZT2NaSEt3WkR6UXZDNjhEVkdzMF9EZjQ3RHJjdnVYb0ZOQWVpQ2dIa1hIcmtrUExmdHZOdU5qQlJOS29QUEFwc1NXek9wdE1OM2NuWm81N0NnM1VjTmVRbGJIanB5SHRNZTMzSXU3Tkt1WDh6ZG9yZU1mVkNuNGR2RjhSblhmSXUtWlpYb1haTklaTFpYWU9Ya3dZTUY5QVRob1FqdW0wclhyaE9HbzF2cXFvY3lQSTJ0RHB5OW40eTdPZURPOGhlVzM1c1lVSF9TWHBtR2F6TjVZYS1sZWFCR1p1T2tTLW41dkJYTE1tWU1BSEN0T3Z4RERDWGV0RVFGTFMxZ3pVNnZPQnZSRjd5VnI2WGpvZEw2VDVYMjlOWVNjRVdNUEhIMWZ5bjBjX20xLURxeThwT0RETHhIS29hUVRpeWZXeHRycy1MXw?oc=5",
-      "summary": "",
-      "published_at": "2026-12-14T13:12:03Z",
-      "source": "جريدة العاصمة",
-      "city_id": "fes",
-      "topic": "general",
-      "lang": "ar"
-    },
-    {
       "title": "حملة أمنية بالصويرة توقف هارب من التجنيد العسكري ومراهقين يرشقون السيارات بالحجر",
       "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9PYlFPMzlEb3duSzE4OHF2NkZ5bzk0am93VGo2UkozSnFqLTJEZGozNU8ySEtMbU52dXNmVlRyb3dSRXFKZnNUa1BZeGZlSDBrdmR4YURWeWo?oc=5",
       "summary": "",
@@ -35711,16 +35753,6 @@
       "city_id": "essaouira",
       "topic": "general",
       "lang": "ar"
-    },
-    {
-      "title": "Ouverture à l’Université Euromed de Fès de la 4e édition de la Journée nationale de l’Industrie",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZmhKdG5vY2FCVGRRNFM2Nll3czkwejUzRkJqODVYTHJVYU9BLWhnRldqWWJLekRmTFFYajBrTGNnNGxTcENSVWFNek4wcFRCSHplbWh2QWtwNGpmSGpmNjVUNG1sQXROVWtWR3NUek5xV01UQktoWmQwZ2lYUmJHZEhSa3h0OHJDMzhJSWdqcjNJamVoZnpaelJOdF9pX3VCZ0tOWWRtMUF3T1VTRjZlWHI4UlF5Y2I1aWRjdg?oc=5",
-      "summary": "",
-      "published_at": "2026-12-14T13:07:57Z",
-      "source": "Le Reporter.ma",
-      "city_id": "fes",
-      "topic": "society",
-      "lang": "fr"
     },
     {
       "title": "أسبوع للرؤية والتضامن يستهدف فحص بصر ألف تلميذ بسلا",
@@ -38208,16 +38240,6 @@
       "lang": "ar"
     },
     {
-      "title": "نتيجة مباراة اتحاد طنجة ضد نهضة بركان (النتيجة 1-3): الأهداف والتشكيلة والإحصائيات | الدوري المغربي",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1LYk03R0FoOFJMenFoWnFkYjUtUER4a3pXZFBiX3dHN281SU1HMlZCbkUyNjFZSDlOZmMtcEVmRkJ6ZXVYdFJITG16MXRyZjZFbkM0?oc=5",
-      "summary": "",
-      "published_at": "2026-12-13T19:45:16Z",
-      "source": "懂球帝",
-      "city_id": "tangier",
-      "topic": "sports",
-      "lang": "ar"
-    },
-    {
       "title": "Al Hoceima : La société régionale multiservices interviendra-t-elle avant qu'une tragédie ne survienne dans la commune de Louta",
       "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBwRmpUc1JmR29XVlhBWlRnejl2bHE0ZE80eFZkbXVsUEY5NHhhRkg4YTRaTWZ1N29iQWFqWlJDN0ZWVFoweGpZZFhrVEdhbmhmSXg4?oc=5",
       "summary": "",
@@ -40265,16 +40287,6 @@
       "source": "Agadir24",
       "city_id": "nador",
       "topic": "politics",
-      "lang": "ar"
-    },
-    {
-      "title": "وجهة نظر | رسوم 15 ألف درهم لدكتوراه وجدة تثير سؤال العدالة",
-      "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQZ2NhUjNDbUVKa3NKdGZDdVlxMmtvTUo4clB1dVRHRndkclRZV2tGb0NWSk9aN0dyVWxjMjgwNzlxcWZDV2tDVGdTMlZoYktiRDNlQ2ZmYWx5TVlDX2NpLUhFNzZmWDcxOENDNVRNZllaNTNhMHFlLVlvZFB1aTFGNzlTdDZKS1JyaDh5ejVPeGE3QVk1LUVJdGdiUEVlMGZuYlBSRjZGS2hlQ05YcnJWeEZTWEN6WnF5Yy1nNDJUdXRvc3ZnMTZPOWl3cVlJSGpnd251NURQbW5Vcmt6anpaR2xRcjR1cERBU0lLSWk0WEhNbmZnTmlLX19XX1RUemp6b0JRenFMX0ZWQnhRZUVwOWdIRHVBVUgzS2I4OA?oc=5",
-      "summary": "",
-      "published_at": "2026-12-13T09:06:59Z",
-      "source": "Detafour",
-      "city_id": "oujda",
-      "topic": "general",
       "lang": "ar"
     }
   ]
